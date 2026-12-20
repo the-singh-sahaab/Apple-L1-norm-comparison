@@ -1,0 +1,87 @@
+{
+  "fused": {
+    "label": "Multi-Scale Fused L1-Grad-CAM",
+    "normalized_deletion_auc": 0.4241,
+    "prob_drop_at_20pct": 49.54,
+    "prob_drop_at_40pct": 59.18,
+    "mean_curve": [
+      1.0,
+      0.6206,
+      0.5046,
+      0.4944,
+      0.4082,
+      0.3439,
+      0.2234,
+      0.2023,
+      0.1909
+    ]
+  },
+  "9": {
+    "label": "Layer 9 SPPF Grad-CAM",
+    "normalized_deletion_auc": 0.5483,
+    "prob_drop_at_20pct": 34.92,
+    "prob_drop_at_40pct": 49.77,
+    "mean_curve": [
+      1.0,
+      0.9072,
+      0.6508,
+      0.5783,
+      0.5023,
+      0.4482,
+      0.3974,
+      0.2793,
+      0.2463
+    ]
+  },
+  "7": {
+    "label": "Layer 7 Conv Grad-CAM",
+    "normalized_deletion_auc": 0.4358,
+    "prob_drop_at_20pct": 49.81,
+    "prob_drop_at_40pct": 56.97,
+    "mean_curve": [
+      1.0,
+      0.7604,
+      0.5019,
+      0.4364,
+      0.4303,
+      0.3341,
+      0.223,
+      0.2016,
+      0.1966
+    ]
+  },
+  "5": {
+    "label": "Layer 5 Conv Grad-CAM",
+    "normalized_deletion_auc": 0.4028,
+    "prob_drop_at_20pct": 55.14,
+    "prob_drop_at_40pct": 62.38,
+    "mean_curve": [
+      1.0,
+      0.5484,
+      0.4486,
+      0.4356,
+      0.3762,
+      0.3467,
+      0.2772,
+      0.1963,
+      0.1865
+    ]
+  },
+  "random": {
+    "label": "Random Masking Baseline (5 trials)",
+    "normalized_deletion_auc": 0.4882,
+    "prob_drop_at_20pct": 28.45,
+    "prob_drop_at_40pct": 58.78,
+    "mean_curve": [
+      1.0,
+      0.7932,
+      0.7155,
+      0.5709,
+      0.4122,
+      0.3146,
+      0.2395,
+      0.228,
+      0.2636
+    ]
+  }
+}

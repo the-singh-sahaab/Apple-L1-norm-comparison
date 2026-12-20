@@ -1,0 +1,78 @@
+{
+  "split": "val",
+  "images": 802,
+  "checkpoint": "/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/mobilenetv3-large-20261213-192455-829972/best.pt",
+  "checkpoint_epoch": 21,
+  "loss": 0.08595552754998419,
+  "accuracy": 0.972568578553616,
+  "macro_f1": 0.969970846076866,
+  "classification_report": {
+    "Alternaria leaf spot": {
+      "precision": 0.9420289855072463,
+      "recall": 0.9420289855072463,
+      "f1-score": 0.9420289855072463,
+      "support": 69.0
+    },
+    "Brown spot": {
+      "precision": 1.0,
+      "recall": 0.9764705882352941,
+      "f1-score": 0.9880952380952381,
+      "support": 85.0
+    },
+    "Frogeye leaf spot": {
+      "precision": 0.9693877551020408,
+      "recall": 0.9693877551020408,
+      "f1-score": 0.9693877551020408,
+      "support": 98.0
+    },
+    "Grey spot": {
+      "precision": 0.9206349206349206,
+      "recall": 0.9206349206349206,
+      "f1-score": 0.9206349206349206,
+      "support": 63.0
+    },
+    "Healthy": {
+      "precision": 0.9818181818181818,
+      "recall": 0.972972972972973,
+      "f1-score": 0.9773755656108597,
+      "support": 111.0
+    },
+    "Mosaic": {
+      "precision": 0.9850746268656716,
+      "recall": 0.9850746268656716,
+      "f1-score": 0.9850746268656716,
+      "support": 67.0
+    },
+    "Powdery mildew": {
+      "precision": 0.9791666666666666,
+      "recall": 0.9791666666666666,
+      "f1-score": 0.9791666666666666,
+      "support": 96.0
+    },
+    "Rust": {
+      "precision": 0.9901960784313726,
+      "recall": 0.9901960784313726,
+      "f1-score": 0.9901960784313726,
+      "support": 102.0
+    },
+    "Scab": {
+      "precision": 0.9649122807017544,
+      "recall": 0.990990990990991,
+      "f1-score": 0.9777777777777777,
+      "support": 111.0
+    },
+    "accuracy": 0.972568578553616,
+    "macro avg": {
+      "precision": 0.9703577217475394,
+      "recall": 0.969658176156353,
+      "f1-score": 0.969970846076866,
+      "support": 802.0
+    },
+    "weighted avg": {
+      "precision": 0.972677158777697,
+      "recall": 0.972568578553616,
+      "f1-score": 0.9725811924616384,
+      "support": 802.0
+    }
+  }
+}

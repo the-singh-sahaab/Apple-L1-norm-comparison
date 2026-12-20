@@ -1,0 +1,17 @@
+{
+  "dataset": "/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset",
+  "split": "test",
+  "device": "cuda:0",
+  "gpu": "Quadro RTX 5000",
+  "image_label": "Most frequent annotated box class; ties go to the lowest class ID.",
+  "excluded_unlabeled_images": [],
+  "tested_images": 400,
+  "detector_image_prediction": "Plurality of boxes above vote_conf; tied counts use maximum confidence, then class ID.",
+  "detector_image_score": "Count + 0.5 * maximum confidence; no detections count as an incorrect image prediction.",
+  "vote_conf": 0.25,
+  "detection_proposal_conf": 0.001,
+  "detection_nms_iou": 0.7,
+  "detection_ap_max_predictions_per_image": 100,
+  "latency": "Sequential single-image wall time including decode, preprocessing, forward and prediction postprocessing. GPU synchronized. Three warm-up images excluded from timing.",
+  "network_parameters": "Neural network parameters including the frozen classifier where present."
+}

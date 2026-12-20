@@ -1,0 +1,43 @@
+{
+  "hybrid": "lasso_l1_logistic",
+  "detector": "detector/weights/best.pt",
+  "layers": [
+    1,
+    3,
+    5,
+    7,
+    9
+  ],
+  "embedding_dimensions": 3648,
+  "feature_counts": {
+    "selected": 342,
+    "active": 171
+  },
+  "fit_images": 3606,
+  "test_images": 400,
+  "models": {
+    "l1_logistic": {
+      "cv_accuracy": 0.9891866866963014,
+      "best_params": {
+        "classifier__C": 10
+      },
+      "test_accuracy": 0.98
+    },
+    "lasso_l1_logistic": {
+      "cv_accuracy": 0.9853043441511289,
+      "best_params": {
+        "classifier__C": 0.1
+      },
+      "test_accuracy": 0.9775
+    },
+    "random_forest": {
+      "cv_accuracy": 0.9855825050618371,
+      "best_params": {
+        "classifier__max_depth": 20,
+        "classifier__min_samples_split": 5
+      },
+      "test_accuracy": 0.97
+    }
+  },
+  "ultralytics": "8.4.226"
+}

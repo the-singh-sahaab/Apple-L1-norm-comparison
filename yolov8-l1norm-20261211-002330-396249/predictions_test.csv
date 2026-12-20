@@ -1,0 +1,401 @@
+image,actual_id,actual_class,predicted_id,predicted_class,confidence
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-108-_jpg.rf.4f77540aa8b438f60ddde82b8ec9468b.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9601471616746314
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-113-_jpg.rf.53df385b47157fc29f2600ec3067923a.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.971586314966202
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-155-_jpg.rf.b5aa2bc0f605ce496270688f25c29588.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9489660288476246
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-159-_jpg.rf.50943c007f10661bc5dd4fd0656031c7.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9367432840780557
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-172-_jpg.rf.c2eb0af91c755fda49c24427e1b0fbf9.jpg,0,Alternaria leaf spot,3,Grey spot,0.5133013747714363
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-18-_jpg.rf.2721e59c268c1a9b54d68ea61fd135e9.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.7689294541848695
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-181-_jpg.rf.3b5fc69191057eb24fbb66bffd691923.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9713669253242557
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-201-_jpg.rf.f551778990dd7cbdd272f437e0ca7b9f.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9667541044552554
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-204-_jpg.rf.0a9ce1b756c2fc0e5ffcf0996f736423.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.838741711111273
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-214-_jpg.rf.ca75fc6b68615246129d85fab482ae7f.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.968303361088371
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-224-_jpg.rf.74f044b07a73eb46773126ff86d95266.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9632898488537992
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-226-_jpg.rf.e5c61cf06f2d0de2fe15c5bcfbc57260.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9412283273380393
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-244-_jpg.rf.8156d9d8986c3d64957f80cfdd1a5d13.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.8741528780535234
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-246-_jpg.rf.d9e77bea8192fe9656b4d858ec14b9b1.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9103288286216747
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-249-_jpg.rf.dcb1ce1a6bc8f944ce35e5bd55ac0a49.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9618186154214066
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-270-_jpg.rf.7b11c9be7e715053a5ee7f91a6cf418e.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9588254190901352
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-276-_jpg.rf.5cf521284399b90d1d037742d7a4dfd8.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9456801822539861
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-279-_jpg.rf.842f97ab8f96637fd081eea6fc3eec27.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9600809933808266
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-282-_jpg.rf.8540ecf763f9c54ba70d1fbe1ddbbf8f.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9609878103727587
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-289-_jpg.rf.030a865173069614e285ce1ead3efc1b.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9456604724070339
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-291-_jpg.rf.d7d7483d39ca86ed11c14f3f2224e5d0.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9222547455709817
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-30-_jpg.rf.f448281e8226798fd727990823eec8b8.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.8879164726066099
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-309-_jpg.rf.b1c1ef1f41847fb51202f6ba596f3bea.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.968427480379607
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-311-_jpg.rf.ac1089ed94839dced1634c02b6de0bde.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9713521292903176
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-313-_jpg.rf.d110af09614c991149558cac0b0c811e.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.811381675714992
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-350-_jpg.rf.34e7c6ec6afa8346e9f6b29e6c84a770.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.8756476360025404
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-351-_jpg.rf.a6fe88c9ba6ab00b4bba9855f99f7c77.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9576833071381612
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-357-_jpg.rf.6cd4cde3d09f2ef9a8d2db4934211b22.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9465119484398818
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-361-_jpg.rf.b841d694b8f4e45820de96604679de0f.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9505497593549854
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-368-_jpg.rf.ae4bdf964ac6179251d1d84f7ebd9f4a.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9099788545785661
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-370-_jpg.rf.9bb349b59b5e3f9bf8707fe626c85741.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9224086985996446
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-392-_jpg.rf.77200f6d746efe929755f1a81e9464f5.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.956386098106032
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-43-_jpg.rf.20cb68db68c58818ae7aa6f091a24f90.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9628799804371496
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-53-_jpg.rf.5450ecb9a68d96efc86153d9309d36b8.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9229016559100593
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-57-_jpg.rf.f3756f7278e75061430d9a36cde00d53.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9533877994391531
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-70-_jpg.rf.104c86a11ede8b1bd91ab6e1dc0d36b5.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.9179422103006546
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-78-_jpg.rf.19dfe1824625a5436f7069cf03a98b4c.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.5122498506317844
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-80-_jpg.rf.6cc5272cf9973e05e6765475887560ec.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,0.8242654449354903
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-94-_jpg.rf.da8621172afb5df8ba4063f767bbd96d.jpg,0,Alternaria leaf spot,3,Grey spot,0.9203374908531711
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Alternaria-leaf-spot-96-_jpg.rf.6c8bba9526603873082944755102c2bc.jpg,0,Alternaria leaf spot,3,Grey spot,0.5865592467584687
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-1-_jpg.rf.ade22b6e9291d989961aeff3acbd04b9.jpg,1,Brown spot,1,Brown spot,0.9795212822137382
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-10-_jpg.rf.327beb4e8b166f954863e37fb4f8e6a6.jpg,1,Brown spot,1,Brown spot,0.5899693923658709
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-108-_jpg.rf.5dbe813dc98878a98db0da3a806170ed.jpg,1,Brown spot,1,Brown spot,0.9345506512460225
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-117-_jpg.rf.b77cc8f37cbd1f7949fc14dcbfe91a73.jpg,1,Brown spot,1,Brown spot,0.9660983493452928
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-136-_jpg.rf.26f48f3f40bc5e82e43aa1b93fd6c9a6.jpg,1,Brown spot,1,Brown spot,0.9422374013250525
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-138-_jpg.rf.8df458e0b2739e1183e930b7840066b5.jpg,1,Brown spot,1,Brown spot,0.9369284735512318
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-142-_jpg.rf.8734316fe878d7a4a40936e1c028a8ac.jpg,1,Brown spot,1,Brown spot,0.9651844085605331
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-148-_jpg.rf.e9c5503e759da410a99b2a6bc559b41b.jpg,1,Brown spot,1,Brown spot,0.9362693368263227
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-152-_jpg.rf.607ad4d6f61e414e3a13d24f59bc217f.jpg,1,Brown spot,1,Brown spot,0.9632022766591464
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-158-_jpg.rf.a747a0a49e45414bed6823ef7af7199a.jpg,1,Brown spot,3,Grey spot,0.9171127473362521
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-185-_jpg.rf.668fae90421c9458dfc69b8618c76e5f.jpg,1,Brown spot,1,Brown spot,0.9640605321343578
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-191-_jpg.rf.a697779bf537f68df3264a239f33eb7e.jpg,1,Brown spot,1,Brown spot,0.9683344668451793
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-195-_jpg.rf.ef1e2a8d8d07120fcdeee9d7c1eaef61.jpg,1,Brown spot,1,Brown spot,0.9773694560640712
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-198-_jpg.rf.a95ce38d60d4b27f47aa550478797714.jpg,1,Brown spot,1,Brown spot,0.9640432065874293
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-217-_jpg.rf.c078aee66e164c36dee0273bea6ae290.jpg,1,Brown spot,1,Brown spot,0.9553973571454849
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-224-_jpg.rf.1913b6bd8652fe940c71b3bb894f6a52.jpg,1,Brown spot,1,Brown spot,0.9692271830559058
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-228-_jpg.rf.83091a75f7dc356ef0e8623404592e32.jpg,1,Brown spot,1,Brown spot,0.9452829386110747
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-23-_jpg.rf.06dcacd514df3c37bf1ff2cc3c068a79.jpg,1,Brown spot,1,Brown spot,0.91379379241199
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-234-_jpg.rf.53e77cfcc778ea4742ea3fbb27f4ad15.jpg,1,Brown spot,1,Brown spot,0.9748042062608128
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-243-_jpg.rf.c26ba53db4f4d30c12dc873920275c64.jpg,1,Brown spot,1,Brown spot,0.9690550505476043
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-261-_jpg.rf.cdd82145abe8ef761b11b4d1a92a7d6c.jpg,1,Brown spot,1,Brown spot,0.9480492209863159
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-270-_jpg.rf.d2295633be6418bcfd2b3e58ed487a39.jpg,1,Brown spot,1,Brown spot,0.9728511520331024
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-272-_jpg.rf.7018fcf8fd00ed7066cc81c0554cc98c.jpg,1,Brown spot,1,Brown spot,0.9639995620257784
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-275-_jpg.rf.68b4a1a3d4e05525f1a6b799a6c02d50.jpg,1,Brown spot,1,Brown spot,0.963746358809456
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-287-_jpg.rf.d79cb21d4d2fdaa8d2845d2b0b967642.jpg,1,Brown spot,1,Brown spot,0.9278890819303109
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-289-_jpg.rf.edbe5e55dfe2ddabd40616702038616e.jpg,1,Brown spot,1,Brown spot,0.8303165118244712
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-297-_jpg.rf.0d62657e9a3646d3c2e30502c0fbb724.jpg,1,Brown spot,1,Brown spot,0.9578612719754044
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-303-_jpg.rf.ef47300833041b5ba02a9c4fcfacd1cb.jpg,1,Brown spot,1,Brown spot,0.9520825485326392
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-321-_jpg.rf.651799f41fd2ece5a217205e65e40482.jpg,1,Brown spot,1,Brown spot,0.9627382422301918
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-357-_jpg.rf.f75ea4cb196cbca9efe8b07904df2086.jpg,1,Brown spot,1,Brown spot,0.924189929527724
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-406-_jpg.rf.678a7022784ef07770ad1551b756d581.jpg,1,Brown spot,1,Brown spot,0.8599980395777234
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-407-_jpg.rf.a018f07c7820fb970ca2ebd10b5f5800.jpg,1,Brown spot,1,Brown spot,0.9469011057997588
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-44-_jpg.rf.1eb76aa3d54a4a128c4e7f11c06adcfe.jpg,1,Brown spot,1,Brown spot,0.9760869609342268
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-58-_jpg.rf.dba17dc4d285868786f3fd730eb42a5d.jpg,1,Brown spot,1,Brown spot,0.8941547009310149
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-59-_jpg.rf.35f46e6e924c8bb2e8035f9cf15403bc.jpg,1,Brown spot,1,Brown spot,0.9300958562752685
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-65-_jpg.rf.7fd3f3e2c158fc293dc354cb0b45f420.jpg,1,Brown spot,1,Brown spot,0.8873035259401929
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-81-_jpg.rf.5d0aa57a63f097edd51bcc5e3e8029b3.jpg,1,Brown spot,1,Brown spot,0.9613710630202634
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Brown-spot-85-_jpg.rf.e35acdf317f2095f80b7ee95892d8a62.jpg,1,Brown spot,1,Brown spot,0.9579672676011027
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1002-_jpg.rf.031637fc6454124a253bfe78440c6bd8.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9129878907824089
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1020-_jpg.rf.ff9f52d9eea0de3f89fce4b2d08c8a04.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9326918970825732
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1023-_jpg.rf.c4c2294fd5cf53fa915fae0c52ab8123.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9525617724345419
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1028-_jpg.rf.67249da7708f6f85f95c4548c0a9f574.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9470076746908852
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1051-_jpg.rf.e9f58d8ece5fcffcc6fc93d77aa1308b.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.8365285039720439
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1056-_jpg.rf.5bc4e0ae9d06dd12670e513ed99eab2e.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9650865979099548
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1066-_jpg.rf.11b48810f922f16e79be9a41fc6b810f.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.965464895830336
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1072-_jpg.rf.b9364ebdbd3e3c2d2ca3b6ea9d60d2c1.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9290352512788569
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-11-_jpg.rf.1a9030a1e4a83b34d5acfc70d480d6ff.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9623970972273121
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-110-_jpg.rf.f88e0221cff8a4d9f4b4c2e3afb613b7.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9792829201710176
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-111-_jpg.rf.a09daf14fa72d3808539d142eb265b1d.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9351916066990893
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1115-_jpg.rf.7d78cf4a842cfe0c30c91f1d8577d893.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9340126614473262
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1116-_jpg.rf.3f9fd6451de81e9208166a97272fc4c3.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9774839469614913
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1120-_jpg.rf.62c390880b9ac982ac52ccb0c899a893.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9291870440547069
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1130-_jpg.rf.3058cd666bb7f7a2a9d1df3c57af1909.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.929366117361918
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1189-_jpg.rf.53345d6854628f7125b3fb3a8c7af195.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.8092594505973987
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-121-_jpg.rf.f0ff1226a404719f4e45a60b82a2706d.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9719805233775813
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1218-_jpg.rf.6c1e0bbe8858e47864c6741cbcfedc3e.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.8730908641632821
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1224-_jpg.rf.d578988350900b454ef7ec7527634b8e.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.8965493045285674
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-128-_jpg.rf.f7028f1efc506e61ed4051407afbf73e.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9785492882017657
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1280-_jpg.rf.ef3e7dd61ed7f7a5116890564cf1c563.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9116053323569453
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1314-_jpg.rf.2a647e4926d60526a3d27579bcaff633.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.7056097532171552
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1326-_jpg.rf.00094aaf9e7a5c9f9a20eb09838c9262.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9757063458721336
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1332-_jpg.rf.d1325040ea06c15a8150686e8feabfa1.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9641497495305916
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1374-_jpg.rf.c78b90eac97565c75be48485b4b27506.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9557748929084161
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1538-_jpg.rf.a47cc272489050d44306d24532132bb2.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.97092275377633
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1554-_jpg.rf.7cb4c5dbaf495c3601cae02030f8e825.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9738582397031014
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-171-_jpg.rf.e6a02bbcf6673b01da91c8bea3279872.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9786204404832368
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1736-_jpg.rf.94521efe8b80c5c11e7217f26ad9c6ba.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9719400652551308
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1755-_jpg.rf.d03b214e083b24c4b0d9f48882600069.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9482799728098419
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1798-_jpg.rf.05a24fdf7e56de3b690427ef66901eff.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.7994672580501762
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1811-_jpg.rf.d0b080117e21e1a661df9f1657096adc.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9697864484374434
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1831-_jpg.rf.24e2928219020a01e4724d25d1146572.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.912794849746324
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1832-_jpg.rf.969fb800404ed7cabe2c655726b8a0c2.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.8740831780365312
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1838-_jpg.rf.ed96b78780ed6ecd4cbf9e115cb70cec.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9554451067469698
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-186-_jpg.rf.272ffda6da748e25316fb26d6821e846.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9107468535045307
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1862-_jpg.rf.bb0ce61d772bb4982e4da7c1e39315f6.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9557647638985998
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1880-_jpg.rf.cc960191b6b7388a1ae865fb1a6c0b62.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9775092091192904
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-194-_jpg.rf.4b818265e08439772d417f20ed197f9a.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9562510023524484
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1952-_jpg.rf.cfbb60cdc4989f530e753bda81f942cc.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.8668254722508227
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1960-_jpg.rf.4b1f5898b009e3e6f7df0a9dce6e7545.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9444260828430676
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-1988-_jpg.rf.038ab405a16337094e23aa5c4e5bf16f.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9463093761407387
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-2024-_jpg.rf.0594a440dbc2882b8c051ca38a67f486.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9410410498688068
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-2051-_jpg.rf.07bad2b71d8796f6e6f90b0abfbe11c4.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9420843208780256
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-2074-_jpg.rf.a213940173074923da595b3da7547787.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.95941919888334
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-211-_jpg.rf.26df78073fe1b2caf902d1fd154f9388.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9672554269696935
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-2141-_jpg.rf.d27e26f8fcb3f9be01f3597ec1e0be13.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9317877548242917
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-2243-_jpg.rf.a11fe6f253d5d7d6fe3122bfa1819c65.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9187560938179876
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-227-_jpg.rf.20aae6a45a0353a258d4f3d9bc24354b.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.97087450397659
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-228-_jpg.rf.97cad26892b18a669d7f9e465da96efe.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9306104558887814
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-2294-_jpg.rf.3e10a0edb7db425008eeaafb781cca5f.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9199723480173193
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-232-_jpg.rf.b4bca5151df0db76a06f9c4ef219804f.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.968752978783789
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-2338-_jpg.rf.e5824154168ce46cd1d5d4e461ce77a7.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9541842534855907
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Frogeye-leaf-spot-2364-_jpg.rf.7171a44bcc09fb7257b5df64511bbd15.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.9643764620683781
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-101-_jpg.rf.4dbb81cc3a9664a6058cf4b3fbdd42b5.jpg,3,Grey spot,3,Grey spot,0.9366676975959503
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-112-_jpg.rf.0278a3fd50dc5d24b00002013c6842c4.jpg,3,Grey spot,3,Grey spot,0.9242997811979092
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-121-_jpg.rf.8f96c00671001a22bda423f4ac0680b2.jpg,3,Grey spot,3,Grey spot,0.7254733274178605
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-128-_jpg.rf.7027d4a132dba86b69185a61f1c54d79.jpg,3,Grey spot,3,Grey spot,0.9504036242036825
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-140-_jpg.rf.ea388c8bf18e68adfecfb720d2db6bfd.jpg,3,Grey spot,3,Grey spot,0.9678784592621696
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-158-_jpg.rf.d8b47049ef109fb27127a6b7bac80a8f.jpg,3,Grey spot,3,Grey spot,0.8808557560268769
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-17-_jpg.rf.ca8bb28a911f9d11e4c75e4fba6fbe85.jpg,3,Grey spot,3,Grey spot,0.5334786501680348
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-192-_jpg.rf.6b84e2b99e60a6d85de58bc376b0186c.jpg,3,Grey spot,3,Grey spot,0.9456513389741562
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-198-_jpg.rf.06e1bcafb827c284f157f02b5c0322fa.jpg,3,Grey spot,3,Grey spot,0.9482106487414518
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-200-_jpg.rf.2a02d049960335bc9cf361b67fce2c68.jpg,3,Grey spot,3,Grey spot,0.9110486881539358
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-223-_jpg.rf.f1b7e857498fc4e12a4584b67ac089fc.jpg,3,Grey spot,3,Grey spot,0.8676372121812171
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-231-_jpg.rf.c34980db694b12c849ca9c8692af2148.jpg,3,Grey spot,3,Grey spot,0.9296910854108731
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-26-_jpg.rf.da5fd4b58bf528e2f569e990c29fc8cc.jpg,3,Grey spot,3,Grey spot,0.9276556232901328
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-260-_jpg.rf.57288e4adefdba011f621bafdd082881.jpg,3,Grey spot,3,Grey spot,0.9396538820286294
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-266-_jpg.rf.4caebac7aa84652a1d4b28bf201db670.jpg,3,Grey spot,3,Grey spot,0.9386266779118307
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-268-_jpg.rf.46ca4b6edd355aab3e13a8e960b2cf32.jpg,3,Grey spot,3,Grey spot,0.7218168592614242
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-269-_jpg.rf.a7f3f668b47706c52af9e9378024f3be.jpg,3,Grey spot,3,Grey spot,0.9495643597464961
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-27-_jpg.rf.81734798a745ed16dcb9e58ad4d7064b.jpg,3,Grey spot,3,Grey spot,0.9382949814030331
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-273-_jpg.rf.c85a4ddd7990789aa1924a8e83d15046.jpg,3,Grey spot,0,Alternaria leaf spot,0.4809825252689051
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-295-_jpg.rf.edd92d5c7393d0a8d259d19d1596c496.jpg,3,Grey spot,3,Grey spot,0.5719519847336457
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-30-_jpg.rf.63bd29323bfb1520395f6e1eeb43c567.jpg,3,Grey spot,3,Grey spot,0.9088796196906186
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-305-_jpg.rf.dedea2d12098c3fdbc3d8ffd9b96bba2.jpg,3,Grey spot,0,Alternaria leaf spot,0.834421957510325
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-31-_jpg.rf.f1d4c0181fc3121c87a439b9945def9f.jpg,3,Grey spot,0,Alternaria leaf spot,0.8675098412862505
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-314-_jpg.rf.e03880ad201daf068b3bbda179aa4aa8.jpg,3,Grey spot,3,Grey spot,0.9360626601644482
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-317-_jpg.rf.5f29baea962cc2147aa117be440fb1ff.jpg,3,Grey spot,3,Grey spot,0.5818470996512912
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-318-_jpg.rf.91349c64fc0a7e585075581e93250f8e.jpg,3,Grey spot,3,Grey spot,0.8127461097672789
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-327-_jpg.rf.8e63241f6aab97450adcbf92e31480fd.jpg,3,Grey spot,3,Grey spot,0.9336696179062967
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-336-_jpg.rf.c4d42c4f65221affa4f393b7e287c2bb.jpg,3,Grey spot,3,Grey spot,0.9011916377486724
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-34-_jpg.rf.a12ba89eb9d3354be966e0473a15c1d9.jpg,3,Grey spot,3,Grey spot,0.8004048866777908
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-42-_jpg.rf.1f9dde17d812b3b7816a47c640bcf065.jpg,3,Grey spot,0,Alternaria leaf spot,0.5349641373616423
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-5-_jpg.rf.5a59faae7c8764b31233d7663a41f304.jpg,3,Grey spot,3,Grey spot,0.39458373718816986
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-6-_jpg.rf.fa40b9fc7506569ae9ecfd86b8499eed.jpg,3,Grey spot,3,Grey spot,0.7514716868579387
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-60-_jpg.rf.7e608c2825db009bcf3164988e1700ca.jpg,3,Grey spot,3,Grey spot,0.7623587364651795
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-71-_jpg.rf.b49dde738f4c0cba1300293c0c1b0c7d.jpg,3,Grey spot,3,Grey spot,0.9322498860912533
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-9-_jpg.rf.4c00b411760a26d44e53adbea715ddcd.jpg,3,Grey spot,3,Grey spot,0.910098392237841
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-91-_jpg.rf.1744a77bda33b2be99420cf68e8bc547.jpg,3,Grey spot,3,Grey spot,0.911878886371469
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Grey-spot-97-_jpg.rf.de69c5577b2135ea2d9bea281a55a576.jpg,3,Grey spot,3,Grey spot,0.9610827535788615
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-107-_jpg.rf.92730daa2ecfade2ab9d9eae49c1087a.jpg,4,Healthy,4,Healthy,0.951569789323174
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-140-_jpg.rf.22d51b44fad1937cc487b0ffa056c68a.jpg,4,Healthy,4,Healthy,0.9615436144513764
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-172-_jpg.rf.01237d20d3ed939cacd4da642d0bbbaa.jpg,4,Healthy,4,Healthy,0.8953226651987106
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-18-_jpg.rf.ee64983ee0091fc52d033e0e782c315a.jpg,4,Healthy,4,Healthy,0.9734376287133384
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-184-_jpg.rf.afec654a0cb8dc1402c0cb63811e4f2b.jpg,4,Healthy,4,Healthy,0.9748974382272605
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-197-_jpg.rf.00de32e41a7a2b66f17e1d068c7e23f5.jpg,4,Healthy,4,Healthy,0.9655559397410836
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-252-_jpg.rf.ad31505fbb48d41841a69e7a4261eb37.jpg,4,Healthy,4,Healthy,0.9604058350753312
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-256-_jpg.rf.29edd6b19caae7301fa4e8dcfa58738a.jpg,4,Healthy,4,Healthy,0.9804775594205075
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-257-_jpg.rf.f474bf32e7f477ef85582983e5e83a69.jpg,4,Healthy,4,Healthy,0.9696983843089656
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-272-_jpg.rf.8c87091173c8b5ea1f60fb8969e60a2c.jpg,4,Healthy,4,Healthy,0.9067969613461258
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-274-_jpg.rf.0c4cc01def4e061f69422c39c021779b.jpg,4,Healthy,4,Healthy,0.9715731259236589
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-278-_jpg.rf.b8e2c7da33f6e53800e6807fc55056be.jpg,4,Healthy,4,Healthy,0.9664642358805625
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-302-_jpg.rf.41866b6bd44c2671de49bde3af44b8f5.jpg,4,Healthy,4,Healthy,0.964890381283119
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-319-_jpg.rf.7268d3fe1021cb44fd60ecac4746783b.jpg,4,Healthy,4,Healthy,0.9661616484013213
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-33-_jpg.rf.91453e621411c15d8c7e0769ed37912b.jpg,4,Healthy,4,Healthy,0.9733114518243009
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-338-_jpg.rf.c5622f3e031f51fefab89f96062d2047.jpg,4,Healthy,4,Healthy,0.9628043748000329
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-339-_jpg.rf.51915dc05b847fa8ea6e39cc0dfccfc5.jpg,4,Healthy,4,Healthy,0.97142350616726
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-357-_jpg.rf.76189a15d591ad3e9892c552d758bd96.jpg,4,Healthy,4,Healthy,0.9095519700575231
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-361-_jpg.rf.e5f88517b8854ea35226f8f320b8388e.jpg,4,Healthy,4,Healthy,0.9698088160863518
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-394-_jpg.rf.f8c811fb9ef60edf5418e75c587fa5db.jpg,4,Healthy,4,Healthy,0.9735360941671325
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-4-_jpg.rf.97d6697d4ee3f2a8ca62765ebb265704.jpg,4,Healthy,4,Healthy,0.9222404919289866
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-401-_jpg.rf.db48dedc64a24056b7e0916c4cdcba97.jpg,4,Healthy,4,Healthy,0.952385664881949
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-407-_jpg.rf.8f0c5a9e13717cde86d2f0392a90c7dd.jpg,4,Healthy,4,Healthy,0.9748277130056751
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-427-_jpg.rf.1540c66a4db9a24fb033abf27e4a8318.jpg,4,Healthy,4,Healthy,0.9773747471876706
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-442-_jpg.rf.36ebed323c359406c01b2c0628a8df92.jpg,4,Healthy,4,Healthy,0.9008051892556421
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-466-_jpg.rf.08049d1b37afd2e8df6c171856203ff1.jpg,4,Healthy,4,Healthy,0.9696217113060619
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-467-_jpg.rf.f05617d04c9bd6105b615460ab509ee5.jpg,4,Healthy,4,Healthy,0.9706908880531369
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-469-_jpg.rf.2292fc3d996d1818dda6eba7e5bd6459.jpg,4,Healthy,4,Healthy,0.9746835132735391
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-485-_jpg.rf.9822555d694168e9b5aebd0ec768f692.jpg,4,Healthy,4,Healthy,0.9185378939066348
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-493-_jpg.rf.4c6c953dbebda714ee296e922a21a769.jpg,4,Healthy,4,Healthy,0.9604658728640343
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-497-_jpg.rf.ae2ffe33b8f91f091792aa3b0f1f1f9b.jpg,4,Healthy,4,Healthy,0.9765074612865613
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-508-_jpg.rf.a47798d8b7f6c1370389c2f42b086861.jpg,4,Healthy,4,Healthy,0.9537578677196576
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-51-_jpg.rf.d228b2c8c776515108d276c8f2b52803.jpg,4,Healthy,4,Healthy,0.9661973090830037
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-511-_jpg.rf.3caf4af49c6cf82b1e923e86622ca761.jpg,4,Healthy,4,Healthy,0.9795872149147117
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-515-_jpg.rf.e851acc488ffb43813b0382777186959.jpg,4,Healthy,4,Healthy,0.9506120640548054
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-66-_jpg.rf.9a452c0c92fa40c66c25f47dac319155.jpg,4,Healthy,4,Healthy,0.9625683004807116
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-75-_jpg.rf.8082883b71d0cd93f98115cdad9f112f.jpg,4,Healthy,4,Healthy,0.9564793313091746
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-84-_jpg.rf.2a59badfaf2032220dd60f56ab07b37b.jpg,4,Healthy,4,Healthy,0.9647528468704821
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-9-_jpg.rf.5c49b6d9297c75b25e9e5a504c6c4eef.jpg,4,Healthy,4,Healthy,0.9154573319566497
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-91-_jpg.rf.917df9a675e92f07d2597551dd6b563f.jpg,4,Healthy,4,Healthy,0.9738311508189531
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-96-_jpg.rf.ab5181113054a9462f1e5fce7f06809f.jpg,4,Healthy,4,Healthy,0.9779178351204012
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Health-98-_jpg.rf.61f365125493ecfdaf6843ce56c86daa.jpg,4,Healthy,4,Healthy,0.9819784384305288
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-106-_jpg.rf.29a3c2926d271190de6cf8e4c3aab78b.jpg,5,Mosaic,5,Mosaic,0.9456415212931347
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-107-_jpg.rf.71b617252d6ee0d9c6e01f753d0fe1fb.jpg,5,Mosaic,5,Mosaic,0.9151261816571806
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-149-_jpg.rf.165436ccc40978bd334cf5bb88412acf.jpg,5,Mosaic,5,Mosaic,0.8407092325748066
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-192-_jpg.rf.c8eba2e41c6d937aa4b80ba45eec8a19.jpg,5,Mosaic,5,Mosaic,0.9511598712599598
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-200-_jpg.rf.0b201a1695172697ab74af3dd8851109.jpg,5,Mosaic,5,Mosaic,0.9139438626049069
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-205-_jpg.rf.881da957e116f07f34a5fa6cc037203f.jpg,5,Mosaic,5,Mosaic,0.9687340041761173
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-209-_jpg.rf.0a37d80193aaee6a752e94947050bedd.jpg,5,Mosaic,5,Mosaic,0.9770095137501348
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-217-_jpg.rf.ef170d326b16e868f76edeb3e0c9fe4c.jpg,5,Mosaic,5,Mosaic,0.9730236188439554
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-22-_jpg.rf.2b42825e84ba302df1bc8810354a034d.jpg,5,Mosaic,1,Brown spot,0.5028688009519899
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-220-_jpg.rf.f1d4bddd32933160dcb1a75a1eab8c66.jpg,5,Mosaic,5,Mosaic,0.9431780373815868
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-226-_jpg.rf.e5fb01a6b05a094ca66d3a7353e4fb77.jpg,5,Mosaic,5,Mosaic,0.9671733854211392
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-233-_jpg.rf.48d16f7989191435d862c804b7199a94.jpg,5,Mosaic,5,Mosaic,0.9406801050295064
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-244-_jpg.rf.a793acc0856cb44b6796e716e09210f6.jpg,5,Mosaic,5,Mosaic,0.9274928087401111
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-253-_jpg.rf.991462e0bc63d5927753b9531c735103.jpg,5,Mosaic,5,Mosaic,0.9624167982438933
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-254-_jpg.rf.9897966f42a0d57c0eeb864c00ff3786.jpg,5,Mosaic,5,Mosaic,0.9540727580502242
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-27-_jpg.rf.53da8eb2d993d12d2e8f7c03846a6034.jpg,5,Mosaic,5,Mosaic,0.9779839164524806
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-271-_jpg.rf.a7b31a5735e7a776463b7ebdd6978ef8.jpg,5,Mosaic,5,Mosaic,0.9620730888030303
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-272-_jpg.rf.76c9c9bba04d6c18dd56662b07dfec47.jpg,5,Mosaic,5,Mosaic,0.9792726615520314
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-301-_jpg.rf.62fb0c0fc19649ed2393cd87dd07a22c.jpg,5,Mosaic,5,Mosaic,0.9217517428508503
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-302-_jpg.rf.82c45eabafa5c05a4625c5a28f7c1e9e.jpg,5,Mosaic,5,Mosaic,0.926757018913288
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-314-_jpg.rf.318bb4b158f11b096494bebfe55fdc07.jpg,5,Mosaic,5,Mosaic,0.9133485950111181
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-316-_jpg.rf.ce495c2c7a04cf84ab96f3b4b98e2783.jpg,5,Mosaic,5,Mosaic,0.9695556539618153
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-340-_jpg.rf.9a8657a023fd9ef9606ba7b8ec2f6e63.jpg,5,Mosaic,5,Mosaic,0.937909621978942
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-346-_jpg.rf.09719d72d30c9d35260121468efdd5a9.jpg,5,Mosaic,5,Mosaic,0.9459816695052268
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-352-_jpg.rf.6869b98fbc9ae2e4b2d4507b089cc10f.jpg,5,Mosaic,5,Mosaic,0.9669060495399988
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-39-_jpg.rf.8659571c51a235dfa827837f3ce10952.jpg,5,Mosaic,5,Mosaic,0.8489515689866612
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-51-_jpg.rf.370e959277d27b4266fec6e896f7629d.jpg,5,Mosaic,5,Mosaic,0.929055953921503
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-63-_jpg.rf.0705e912f598bd0c42718dd5ecd52dfd.jpg,5,Mosaic,5,Mosaic,0.9483595360185769
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-73-_jpg.rf.d68d2f1b36fd2203a1615ff711de8312.jpg,5,Mosaic,5,Mosaic,0.8676649855652747
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-81-_jpg.rf.27be1605d95f11f59b780bdd258cb96a.jpg,5,Mosaic,5,Mosaic,0.9608815714305479
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-84-_jpg.rf.4f5b8272c1f995253d9f5d9bce547869.jpg,5,Mosaic,5,Mosaic,0.9598375283915362
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Mosaic-96-_jpg.rf.3bc4313994d0dbd1f339feb1f482d79c.jpg,5,Mosaic,5,Mosaic,0.965163398596176
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1207-_jpg.rf.14c287e0c1a7f290b70e6b9c1d17223c.jpg,6,Powdery mildew,6,Powdery mildew,0.9539440203808053
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1209-_jpg.rf.a773de5fe2fa31c56d1580b706c09b62.jpg,6,Powdery mildew,6,Powdery mildew,0.9468098677793901
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1221-_jpg.rf.bdadd4850aefd7c4fdc5c4646ec0d940.jpg,6,Powdery mildew,6,Powdery mildew,0.9445236921551907
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1229-_jpg.rf.524dbf86ffb1c4c740d9d2f5a4435e06.jpg,6,Powdery mildew,6,Powdery mildew,0.9641935215728127
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1245-_jpg.rf.f252281af0419f1822c261627134decf.jpg,6,Powdery mildew,6,Powdery mildew,0.9512134262084749
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1247-_jpg.rf.340122e5a479d201ebc526cc2dbe8d8c.jpg,6,Powdery mildew,6,Powdery mildew,0.9764502161686747
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1257-_jpg.rf.3eb01cb06cafca6b5c760e82d8393ad8.jpg,6,Powdery mildew,6,Powdery mildew,0.9539876001323211
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1261-_jpg.rf.9f6f9d3c36deb88d6895a259c3a9e3d5.jpg,6,Powdery mildew,6,Powdery mildew,0.9587742397651663
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1287-_jpg.rf.b931d0e806e4a9a9c8d8d12cfb8f7f40.jpg,6,Powdery mildew,6,Powdery mildew,0.9581009526761232
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1292-_jpg.rf.2df30ccb72d452c187f274f934a729e4.jpg,6,Powdery mildew,6,Powdery mildew,0.950933825547065
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1299-_jpg.rf.725ccb68c9578e29f4ace913170ac882.jpg,6,Powdery mildew,6,Powdery mildew,0.9296675489748097
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1340-_jpg.rf.301245161bf02048706c7feccb52f59e.jpg,6,Powdery mildew,6,Powdery mildew,0.9468651212428606
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1368-_jpg.rf.0ff020a6ce6ed4da7bef8a368439efbb.jpg,6,Powdery mildew,6,Powdery mildew,0.9717919691572999
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1369-_jpg.rf.5fa7e887d7d8af1c54ae03954d0d7461.jpg,6,Powdery mildew,6,Powdery mildew,0.9557269189301713
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1482-_jpg.rf.a1172e201d9b3ddc05e9e8711960a390.jpg,6,Powdery mildew,6,Powdery mildew,0.966974920746255
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1498-_jpg.rf.a0af5e855e1bf63d211ecaad87d3addc.jpg,6,Powdery mildew,6,Powdery mildew,0.9509649761871611
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1524-_jpg.rf.ad3654262864f4319c6449c86324b828.jpg,6,Powdery mildew,6,Powdery mildew,0.9521566977133752
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1580-_jpg.rf.8dfa187ad63571a42af788bc4fd1329c.jpg,6,Powdery mildew,6,Powdery mildew,0.9696527480291878
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1583-_jpg.rf.945cbe63916b2804c25e5bb9468da820.jpg,6,Powdery mildew,6,Powdery mildew,0.9547036110447508
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1608-_jpg.rf.6c9d29dce9dda9f6a31b511e24ff017c.jpg,6,Powdery mildew,6,Powdery mildew,0.9599934740868414
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1636-_jpg.rf.e2e7e69819f5d19a1353a6f67fc6ab1a.jpg,6,Powdery mildew,6,Powdery mildew,0.942627465584466
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1651-_jpg.rf.d1b43029b5a32e071534ed954b6b1c17.jpg,6,Powdery mildew,6,Powdery mildew,0.942278180429519
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1671-_jpg.rf.5369c27b6b190faf79b29f2950c60450.jpg,6,Powdery mildew,6,Powdery mildew,0.954729806976439
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1672-_jpg.rf.5b1b63dc75dd52e54679187cc1285619.jpg,6,Powdery mildew,6,Powdery mildew,0.9284962624691118
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1684-_jpg.rf.c74fd2d183c5ed4384850c7ac2bbe353.jpg,6,Powdery mildew,6,Powdery mildew,0.907090277311864
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1732-_jpg.rf.095ced073373753c6653bdd20b6fae7f.jpg,6,Powdery mildew,6,Powdery mildew,0.961214886370996
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1739-_jpg.rf.eef6f4632d84c13da2850857aafa00de.jpg,6,Powdery mildew,6,Powdery mildew,0.9584425496458454
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1774-_jpg.rf.c52a489b3c61cbb8e90c1ef5b9677935.jpg,6,Powdery mildew,6,Powdery mildew,0.9714173575358931
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1796-_jpg.rf.4aa1f4919fae27ba9011784cbf5814eb.jpg,6,Powdery mildew,6,Powdery mildew,0.9756659739895951
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1818-_jpg.rf.07beace7395d3f456dfe62852f3cd40d.jpg,6,Powdery mildew,6,Powdery mildew,0.9686027380959783
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1835-_jpg.rf.1114b4cdec08ae48a7f5d02e93b3a818.jpg,6,Powdery mildew,6,Powdery mildew,0.9609389565066352
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1863-_jpg.rf.769451799e8e6f395466065a8ffd478a.jpg,6,Powdery mildew,6,Powdery mildew,0.9628105706339468
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1873-_jpg.rf.dd540ad0f075c8fe94711d6865b9c5ed.jpg,6,Powdery mildew,6,Powdery mildew,0.9761422550785998
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-1967-_jpg.rf.0a372368dd8574c59124a6329ad78584.jpg,6,Powdery mildew,6,Powdery mildew,0.9610526295713312
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2001-_jpg.rf.b61f416746fddd6a68c12b5081472a4f.jpg,6,Powdery mildew,6,Powdery mildew,0.9551058227403614
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2098-_jpg.rf.e0b4266463e2d972b80af9ef3f512e4d.jpg,6,Powdery mildew,6,Powdery mildew,0.9576535461535857
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2127-_jpg.rf.e8b42f59c019db48d0d38aebb8f55c58.jpg,6,Powdery mildew,6,Powdery mildew,0.9686639084716441
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2147-_jpg.rf.b85045a1d9102d1583bbea912fce396f.jpg,6,Powdery mildew,6,Powdery mildew,0.5495544890506021
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2154-_jpg.rf.1c6ef7d6a690611927113b0bf0cdabca.jpg,6,Powdery mildew,6,Powdery mildew,0.912609357967088
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2182-_jpg.rf.2aecb3693e510d3336025e70ab2e3fa5.jpg,6,Powdery mildew,6,Powdery mildew,0.9522236323565042
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2191-_jpg.rf.8bf567f13aa0908bc07dd0e531f4489b.jpg,6,Powdery mildew,6,Powdery mildew,0.9598756660949698
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2210-_jpg.rf.893c47173e6f371323b7e364a8eef6eb.jpg,6,Powdery mildew,6,Powdery mildew,0.9526486097247825
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2227-_jpg.rf.5ca4a8690eb47226d4e8b52f00cbd7de.jpg,6,Powdery mildew,6,Powdery mildew,0.9345950288720676
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2232-_jpg.rf.171a88ac896a7b2df3497c916142d5ba.jpg,6,Powdery mildew,6,Powdery mildew,0.9371111258776813
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2245-_jpg.rf.79d61d90f29d7c26ee1e5f78e75180d1.jpg,6,Powdery mildew,6,Powdery mildew,0.9579127354172138
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2247-_jpg.rf.dd9f05963e0d4099bd701fd9bc95c8f4.jpg,6,Powdery mildew,6,Powdery mildew,0.9444499949881522
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2257-_jpg.rf.7eeef310594cb26d16ab8474a4b3bcf4.jpg,6,Powdery mildew,6,Powdery mildew,0.9229196520665442
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2279-_jpg.rf.92068226d875ac4c3f0ed375ee34c032.jpg,6,Powdery mildew,6,Powdery mildew,0.9076283752683565
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2288-_jpg.rf.51268ff1f0744ad1b726d20436dc9589.jpg,6,Powdery mildew,6,Powdery mildew,0.9212563436633552
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2297-_jpg.rf.afaca8b3038f7f23829c9a55b36f6e6e.jpg,6,Powdery mildew,6,Powdery mildew,0.9625664740678542
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2299-_jpg.rf.1f87d7fec81f3c9ae3c9966ef2a8dd5e.jpg,6,Powdery mildew,6,Powdery mildew,0.9655388219250273
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2313-_jpg.rf.2bd333f6004e9634f043b6aabae5f08b.jpg,6,Powdery mildew,6,Powdery mildew,0.9575189386741425
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2314-_jpg.rf.2d9206631e23d2859f2e5932b02d26b1.jpg,6,Powdery mildew,6,Powdery mildew,0.8646207463256698
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2320-_jpg.rf.62f18c587c866203e373e470ffe3ab73.jpg,6,Powdery mildew,6,Powdery mildew,0.9521808348139663
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2322-_jpg.rf.7509d42154103723a7fc409db3f808e5.jpg,6,Powdery mildew,6,Powdery mildew,0.9730801430722861
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2340-_jpg.rf.0da753d0ecec54316bfc6ba0af942e00.jpg,6,Powdery mildew,6,Powdery mildew,0.9675459446988424
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2343-_jpg.rf.84e677d5d7ede4f1d47a53e4e2f73e60.jpg,6,Powdery mildew,6,Powdery mildew,0.9627761501436999
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2350-_jpg.rf.71f768c0ee62193cc1bd94466aa5d0ae.jpg,6,Powdery mildew,6,Powdery mildew,0.9684271112783679
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Powdery-mildew-2359-_jpg.rf.87d7a1766d602d4ff3ad5165085a0a55.jpg,6,Powdery mildew,6,Powdery mildew,0.9405878481698724
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1041-_jpg.rf.d427d4143b8bf5d12e0e99a0bb56a95c.jpg,7,Rust,7,Rust,0.9561979437782299
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1052-_jpg.rf.a8ec80dbed95e6b7c56e7fd25d5c727b.jpg,7,Rust,7,Rust,0.970979545928112
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1054-_jpg.rf.dd10f68c145656757fa90cf88a4e4ccb.jpg,7,Rust,7,Rust,0.9737728853386249
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1114-_jpg.rf.49d41ee15b5d8e7a53810d3ef11b0da0.jpg,7,Rust,7,Rust,0.9534015131063788
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-112-_jpg.rf.38fb47870225221fb2f303689b9c4f9a.jpg,7,Rust,7,Rust,0.9147300647169002
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1129-_jpg.rf.2f278490aaefa3542335ed9ddf38c43e.jpg,7,Rust,7,Rust,0.9438854291437709
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1140-_jpg.rf.0ad385314abf6d604bcd8c539f79ee96.jpg,7,Rust,7,Rust,0.9655297397264035
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1150-_jpg.rf.d1f0d09e7b77942390a942d94f8b1a6b.jpg,7,Rust,7,Rust,0.9141033747082025
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1151-_jpg.rf.02784fc99e4ac65e3af36da86e263bfb.jpg,7,Rust,7,Rust,0.9771582332940314
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1202-_jpg.rf.f8c86544228760399f3ba3c12d5012d5.jpg,7,Rust,7,Rust,0.9495708540165274
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1203-_jpg.rf.1dc4ce63ab7d0230e2e72a02e496f35d.jpg,7,Rust,7,Rust,0.9756031115621427
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1207-_jpg.rf.d7689d558c0c1bda6275b5ff4b79e6ff.jpg,7,Rust,7,Rust,0.9739394882777315
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1221-_jpg.rf.476d799326981657c1c670f39c002dc3.jpg,7,Rust,7,Rust,0.9482931567688344
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1225-_jpg.rf.6c612534fe518fb4cd609ace193c7f89.jpg,7,Rust,7,Rust,0.9636848076343238
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1245-_jpg.rf.2c0d7c143c9a16fb64b89299cc04ec08.jpg,7,Rust,7,Rust,0.9423339680493779
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1287-_jpg.rf.2f2049c41b76bf3feb497d65d0dcbf8d.jpg,7,Rust,7,Rust,0.9467840984923646
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1309-_jpg.rf.3b117b582599d9e934cdd8b2319387f8.jpg,7,Rust,7,Rust,0.9253469739846308
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1339-_jpg.rf.48c55528039d3555cdbbbaf6334881a3.jpg,7,Rust,7,Rust,0.9342900396707408
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1340-_jpg.rf.5d54f96b3ba8172759e7679e04ce44ca.jpg,7,Rust,7,Rust,0.9449744009090719
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1346-_jpg.rf.7335f84ef6163bdf92db848652366a8c.jpg,7,Rust,7,Rust,0.959139966123795
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1359-_jpg.rf.939bf52db73b528c0290f1ddc9f09ae5.jpg,7,Rust,7,Rust,0.9768510433778246
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1374-_jpg.rf.06ccb47ae5fb19c8dec69a6ff8eee083.jpg,7,Rust,7,Rust,0.9676616491808749
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1432-_jpg.rf.811deae46c0a82f78269882942162367.jpg,7,Rust,7,Rust,0.9620243976102523
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1436-_jpg.rf.02d2b8d68a40d1d094b4cdce2c55ef4e.jpg,7,Rust,7,Rust,0.9569000469544001
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1485-_jpg.rf.c483bae3d6b91a44da82e3d5d61cc742.jpg,7,Rust,7,Rust,0.9316389453527758
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1506-_jpg.rf.08ae36cd09c9ea45f1445e5add9c1c65.jpg,7,Rust,7,Rust,0.8014400614344055
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1514-_jpg.rf.d5b9b4106b52de5deba52973c7aeb1a6.jpg,7,Rust,7,Rust,0.9583534416178999
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1522-_jpg.rf.f8a1b108b7099826fc1d0b02a76c6a79.jpg,7,Rust,7,Rust,0.8620448648041227
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1523-_jpg.rf.83ea73ced90398415abfc6e412fb9ce2.jpg,7,Rust,7,Rust,0.9629385260916833
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1607-_jpg.rf.7ce1569b49205c5525df4f81e3054404.jpg,7,Rust,7,Rust,0.8762749681770503
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1622-_jpg.rf.4dbcdf0a3cabdf974339bba4fa48b54d.jpg,7,Rust,7,Rust,0.9483446701720116
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1625-_jpg.rf.ae71f6d0bf0995cf9ffbe20cd0573a9c.jpg,7,Rust,7,Rust,0.9078379670724835
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1629-_jpg.rf.bdf7f2d3d41c8d5121e6ecfa9dd373ad.jpg,7,Rust,7,Rust,0.9667426239284298
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1691-_jpg.rf.5546f4d27933aa0aad9458a55f6033d2.jpg,7,Rust,7,Rust,0.8587882810962871
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1709-_jpg.rf.f34322813fe68596ce4244356e42cb13.jpg,7,Rust,7,Rust,0.9745046225877584
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1726-_jpg.rf.d773c384a67de38e57c10de2788ce802.jpg,7,Rust,7,Rust,0.9145877601104161
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1761-_jpg.rf.bf38a8fc701520993f996815e4542b0a.jpg,7,Rust,7,Rust,0.9476059518888282
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1788-_jpg.rf.2cd581604b47a972f31d733fd0aca870.jpg,7,Rust,7,Rust,0.9818320467977076
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1882-_jpg.rf.0a5391ac2950e4992cb5c4ce5ade23d6.jpg,7,Rust,7,Rust,0.8957671056134756
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1902-_jpg.rf.a55cacc969626b5b34418b13cbca2d84.jpg,7,Rust,7,Rust,0.7087209923553373
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1911-_jpg.rf.b1895e9a9aed0b6ac62ac6061548564a.jpg,7,Rust,7,Rust,0.9450988735036009
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1929-_jpg.rf.c2cdf89e884584470eef938593f2afd5.jpg,7,Rust,7,Rust,0.9788315199189705
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1933-_jpg.rf.0691c145a08bd1a5f04bed18e3097725.jpg,7,Rust,7,Rust,0.9780430951613555
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-1943-_jpg.rf.11ba6635a298c8166a2647f9b1332a29.jpg,7,Rust,7,Rust,0.9089939342398901
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-196-_jpg.rf.462589f4b07d79c4c3a406a86285acda.jpg,7,Rust,7,Rust,0.9846201206722298
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-2061-_jpg.rf.72bd1d7d5fe6f5040237a6ee68e6af71.jpg,7,Rust,7,Rust,0.9527919951155561
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Rust-2064-_jpg.rf.7c4ced9e804019823a67f40db3bb5a5a.jpg,7,Rust,7,Rust,0.9567025075480611
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1181-_jpg.rf.ee04d8452b585de6be3d990d37673d7f.jpg,8,Scab,8,Scab,0.8445279651751729
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1221-_jpg.rf.e9f08b221bc6ee06669808ad14d7f45a.jpg,8,Scab,8,Scab,0.9648673541006907
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1265-_jpg.rf.5db15da9746558f39a3a01146342a53b.jpg,8,Scab,8,Scab,0.9679843193592356
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1324-_jpg.rf.f8bae2a98d36999e3cfe6c09fc5f936e.jpg,8,Scab,8,Scab,0.9686701376633015
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1377-_jpg.rf.5e06f070d4c0118dbb9e7d5de305f480.jpg,8,Scab,8,Scab,0.9841231792655817
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-139-_jpg.rf.7b529bfd03071bb537454c22f589d6f2.jpg,8,Scab,8,Scab,0.951737360018441
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-14-_jpg.rf.c7aa046c085314107d15c4af7dc984ce.jpg,8,Scab,8,Scab,0.9528519540221924
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1417-_jpg.rf.bb323c263c23e5817dd5dedbc61e8ed9.jpg,8,Scab,8,Scab,0.9851275363043256
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1438-_jpg.rf.2ccc12990d8829089ead23d041b59cff.jpg,8,Scab,8,Scab,0.948694717107908
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1473-_jpg.rf.efd3c87b54ea9ea59b1920781e75b162.jpg,8,Scab,8,Scab,0.9752074605470488
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1474-_jpg.rf.7eb6218259284f0edb205511a3cf71c9.jpg,8,Scab,8,Scab,0.9800149805591881
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1475-_jpg.rf.2b793188eba75249db2eb242888e0cac.jpg,8,Scab,8,Scab,0.9256824905738373
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1530-_jpg.rf.b844d6dabc475150f25591eb176dc630.jpg,8,Scab,8,Scab,0.9354502993009559
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1586-_jpg.rf.453484dd3099e2b1bacc669836a4b02c.jpg,8,Scab,8,Scab,0.9364360021313185
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1617-_jpg.rf.a3ba6b3dce77ad491ab22c1d13f06564.jpg,8,Scab,8,Scab,0.9753425379814382
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1667-_jpg.rf.513fde8c1e020fd8e4cb08ff45f24dc5.jpg,8,Scab,8,Scab,0.9501273303825141
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1687-_jpg.rf.5ccdf6d6f452dc370ac75bf660a7fe77.jpg,8,Scab,8,Scab,0.9612522584979436
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1698-_jpg.rf.c58abb45ae63f518e29c65dc0eca312b.jpg,8,Scab,8,Scab,0.8780881023072137
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1714-_jpg.rf.3c5a8bccc613d8fcedd2ee7660bd4527.jpg,8,Scab,8,Scab,0.9722313443858437
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1731-_jpg.rf.5836fdea960b3f9f576227861a81b40a.jpg,8,Scab,8,Scab,0.5795258326471632
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1758-_jpg.rf.62be0e48246575f85584f869a33b03a0.jpg,8,Scab,8,Scab,0.917432220308347
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1766-_jpg.rf.1bb844dd6205159ee66bb48c640af235.jpg,8,Scab,8,Scab,0.9698061709026754
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1771-_jpg.rf.425fbf8f67c0be55fa482f98e51f5caf.jpg,8,Scab,8,Scab,0.9093046181949572
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1780-_jpg.rf.62fd7fb9f85025c216cb67a50610fe87.jpg,8,Scab,8,Scab,0.9538865236841982
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-180-_jpg.rf.f14903d3a34f158a93809bad56a44a2b.jpg,8,Scab,8,Scab,0.9484411439537163
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1807-_jpg.rf.c0554fbc24ef487709ba681a8f0a07c0.jpg,8,Scab,8,Scab,0.9582726037741955
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1816-_jpg.rf.4c4f777654991d270f2f45f3e7fd2f88.jpg,8,Scab,8,Scab,0.9177119173456143
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1856-_jpg.rf.8aa66df1436790ea1a22557d06f0238d.jpg,8,Scab,8,Scab,0.9618906550206177
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1890-_jpg.rf.1160bddbddd96bc6a4e9864a36b74c37.jpg,8,Scab,8,Scab,0.9371596580965033
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1943-_jpg.rf.6796a1494a9f540341a09522cd91e5ff.jpg,8,Scab,8,Scab,0.9438530218412021
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-1950-_jpg.rf.48b2ed303914a06b3ddb2c98e8be00ef.jpg,8,Scab,8,Scab,0.9746876649378513
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2010-_jpg.rf.8c8c16e1f979572025f3648c88f11ca9.jpg,8,Scab,8,Scab,0.9758541746600395
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2013-_jpg.rf.88a30b9f5413305492cb1184396dbac6.jpg,8,Scab,8,Scab,0.938723072208445
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2170-_jpg.rf.84b4e64191070f635f6ad2dc6e9c0158.jpg,8,Scab,8,Scab,0.9527654942325976
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2173-_jpg.rf.4da051c91c92fad945a3eeef500aaf77.jpg,8,Scab,8,Scab,0.9382740776430532
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2188-_jpg.rf.0c44c3f09c563f57ca6a3f1b18bab140.jpg,8,Scab,8,Scab,0.9759041934231237
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-224-_jpg.rf.fd7b4a03abbbc273607768940cad28d7.jpg,8,Scab,8,Scab,0.8986759774567838
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2240-_jpg.rf.70cc35e2a86f67f5d564ab0d54b18dac.jpg,8,Scab,8,Scab,0.9220283863691665
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2243-_jpg.rf.698a0e32c3e8ea7b9f70c75b066ecaa7.jpg,8,Scab,8,Scab,0.940920133627991
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2250-_jpg.rf.47df718553656c777e28d8d60f4e7d31.jpg,8,Scab,8,Scab,0.9595427982265892
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2251-_jpg.rf.d3d372d082c89fb138afcf7252445ee6.jpg,8,Scab,8,Scab,0.9503138899405983
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2253-_jpg.rf.2a306576046f4efbc4cfc38549e22a5d.jpg,8,Scab,8,Scab,0.9604706659067473
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2268-_jpg.rf.0394a8352e591175fa550fcb6f4bedf1.jpg,8,Scab,8,Scab,0.9474108740625845
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2280-_jpg.rf.a4f625da8f4255f046b3c9cb4987425b.jpg,8,Scab,8,Scab,0.938560544867143
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2315-_jpg.rf.39981ed24ef748bf1f73cecc1b32f510.jpg,8,Scab,8,Scab,0.9686456196099544
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2328-_jpg.rf.829017758fd5e7f5a143880aa46cbd38.jpg,8,Scab,8,Scab,0.7531532856829587
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2338-_jpg.rf.f4af48a8a765fe125468e2b6f0ef0dee.jpg,8,Scab,8,Scab,0.8243684072212117
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2359-_jpg.rf.7f8a1bf773ba849d233ef014e5143c96.jpg,8,Scab,8,Scab,0.9696796119353852
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2387-_jpg.rf.ca072787a8cccb1f472ff1076b83421c.jpg,8,Scab,8,Scab,0.8834075029316754
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2391-_jpg.rf.2c7f3a1fb61828aee2a8e9eb98ff9bb9.jpg,8,Scab,8,Scab,0.8732106070518495
+/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset/test/images/Scab-2417-_jpg.rf.24097045c151530c9c60738a78016ea9.jpg,8,Scab,8,Scab,0.9621553941646834

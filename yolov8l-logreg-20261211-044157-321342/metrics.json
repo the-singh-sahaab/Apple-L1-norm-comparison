@@ -1,0 +1,26 @@
+{
+  "split": "val",
+  "images": 802,
+  "proposed_boxes": 6385,
+  "yolov8_same_proposals": {
+    "map": 0.6489548683166504,
+    "map_50": 0.8874263763427734,
+    "map_75": 0.7397904396057129,
+    "mar_100": 0.7296991348266602
+  },
+  "yolov8_logistic_regression": {
+    "map": 0.6457077264785767,
+    "map_50": 0.8824487328529358,
+    "map_75": 0.7354537844657898,
+    "mar_100": 0.7277320623397827
+  },
+  "yolo_weights": "/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/yolov8l-d1-i768-4/weights/best.pt",
+  "dataset": "/mnt/vast-kisski/projects/kisski-qag/Rahul_L1_Appleleaf/Dataset",
+  "imgsz": 768,
+  "batch": 8,
+  "nms_iou": 0.7,
+  "proposal_conf": 0.001,
+  "proposal_limit": 300,
+  "evaluation_detection_limit": 100,
+  "classifier": "/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/yolov8l-logreg-20261211-044157-321342/logistic_regression.joblib"
+}

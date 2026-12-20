@@ -1,0 +1,98 @@
+{
+  "split": "val",
+  "images": 802,
+  "weights": "/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/yolov8l-d1-i768-4/weights/best.pt",
+  "imgsz": 768,
+  "accuracy": 0.9825436408977556,
+  "macro_f1": 0.9781726179831295,
+  "original_features": 3840,
+  "selected_features": 698,
+  "cv": {
+    "best_params": {
+      "svm__C": 10,
+      "svm__gamma": 0.001
+    },
+    "best_cv_macro_f1": 0.9845586316255064,
+    "selector_C": 0.1,
+    "training_class_counts": [
+      281,
+      259,
+      344,
+      238,
+      363,
+      269,
+      348,
+      352,
+      350
+    ]
+  },
+  "classification_report": {
+    "Alternaria leaf spot": {
+      "precision": 0.927536231884058,
+      "recall": 0.927536231884058,
+      "f1-score": 0.927536231884058,
+      "support": 69.0
+    },
+    "Brown spot": {
+      "precision": 0.9883720930232558,
+      "recall": 1.0,
+      "f1-score": 0.9941520467836257,
+      "support": 85.0
+    },
+    "Frogeye leaf spot": {
+      "precision": 0.98,
+      "recall": 1.0,
+      "f1-score": 0.98989898989899,
+      "support": 98.0
+    },
+    "Grey spot": {
+      "precision": 0.9344262295081968,
+      "recall": 0.9047619047619048,
+      "f1-score": 0.9193548387096774,
+      "support": 63.0
+    },
+    "Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 111.0
+    },
+    "Mosaic": {
+      "precision": 1.0,
+      "recall": 0.9850746268656716,
+      "f1-score": 0.9924812030075187,
+      "support": 67.0
+    },
+    "Powdery mildew": {
+      "precision": 1.0,
+      "recall": 0.9895833333333334,
+      "f1-score": 0.9947643979057592,
+      "support": 96.0
+    },
+    "Rust": {
+      "precision": 0.9805825242718447,
+      "recall": 0.9901960784313726,
+      "f1-score": 0.9853658536585366,
+      "support": 102.0
+    },
+    "Scab": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 111.0
+    },
+    "accuracy": 0.9825436408977556,
+    "macro avg": {
+      "precision": 0.9789907865208173,
+      "recall": 0.9774613528084823,
+      "f1-score": 0.9781726179831295,
+      "support": 802.0
+    },
+    "weighted avg": {
+      "precision": 0.9824687005507746,
+      "recall": 0.9825436408977556,
+      "f1-score": 0.9824604983778632,
+      "support": 802.0
+    }
+  }
+}

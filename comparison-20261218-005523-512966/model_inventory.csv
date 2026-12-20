@@ -1,0 +1,13 @@
+run,status,detail,kind,artifact
+.ipynb_checkpoints,unrecognized,No supported saved model found.,,
+.venv,unrecognized,No supported saved model found.,,
+efficientnet-b0-20261213-191512-477349,evaluated,,efficientnet-b0-,/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/efficientnet-b0-20261213-191512-477349/best.pt
+mobilenetv3-large-20261213-192455-829972,evaluated,,mobilenetv3-large-,/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/mobilenetv3-large-20261213-192455-829972/best.pt
+resnet50-20261213-184845-099826,evaluated,,resnet50-,/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/resnet50-20261213-184845-099826/best.pt
+vgg16-20261213-190823-707259,evaluated,,vgg16-,/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/vgg16-20261213-190823-707259/best.pt
+yolov8-l1norm-20261211-002330-396249,evaluated,,image_hybrid,/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/yolov8-l1norm-20261211-002330-396249/hybrid_model.joblib
+yolov8l-d1-i768-4,evaluated,,detector,/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/yolov8l-d1-i768-4/weights/best.pt
+yolov8l-l1-svm-20261211-045334-877199,evaluated,,image_hybrid,/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/yolov8l-l1-svm-20261211-045334-877199/hybrid_model.joblib
+yolov8l-logreg-20261211-044157-321342,evaluated,,box_hybrid,/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/yolov8l-logreg-20261211-044157-321342/logistic_regression.joblib
+yolov8l-pca-logreg-20261211-050926-197059,evaluated,,image_hybrid,/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/yolov8l-pca-logreg-20261211-050926-197059/hybrid_model.joblib
+yolov8l-svm-20261211-052617-730425,evaluated,,image_hybrid,/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/yolov8l-svm-20261211-052617-730425/hybrid_model.joblib

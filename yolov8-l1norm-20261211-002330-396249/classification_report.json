@@ -1,0 +1,69 @@
+{
+  "Alternaria leaf spot": {
+    "precision": 0.9024390243902439,
+    "recall": 0.925,
+    "f1-score": 0.9135802469135802,
+    "support": 40.0
+  },
+  "Brown spot": {
+    "precision": 0.9736842105263158,
+    "recall": 0.9736842105263158,
+    "f1-score": 0.9736842105263158,
+    "support": 38.0
+  },
+  "Frogeye leaf spot": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 54.0
+  },
+  "Grey spot": {
+    "precision": 0.8918918918918919,
+    "recall": 0.8918918918918919,
+    "f1-score": 0.8918918918918919,
+    "support": 37.0
+  },
+  "Healthy": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 42.0
+  },
+  "Mosaic": {
+    "precision": 1.0,
+    "recall": 0.96875,
+    "f1-score": 0.9841269841269841,
+    "support": 32.0
+  },
+  "Powdery mildew": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 59.0
+  },
+  "Rust": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 47.0
+  },
+  "Scab": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 51.0
+  },
+  "accuracy": 0.9775,
+  "macro avg": {
+    "precision": 0.9742239029787169,
+    "recall": 0.9732584558242452,
+    "f1-score": 0.9736981481620859,
+    "support": 400.0
+  },
+  "weighted avg": {
+    "precision": 0.9777439024390244,
+    "recall": 0.9775,
+    "f1-score": 0.9775881834215167,
+    "support": 400.0
+  }
+}

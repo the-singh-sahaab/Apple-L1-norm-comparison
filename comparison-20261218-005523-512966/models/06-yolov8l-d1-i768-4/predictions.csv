@@ -1,0 +1,401 @@
+image,actual_id,actual,predicted_id,prediction,score_0,score_1,score_2,score_3,score_4,score_5,score_6,score_7,score_8
+Alternaria-leaf-spot-108-_jpg.rf.4f77540aa8b438f60ddde82b8ec9468b.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,7.414667069911957,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-113-_jpg.rf.53df385b47157fc29f2600ec3067923a.jpg,0,Alternaria leaf spot,3,Grey spot,1.368878573179245,0.0,0.0,2.380472421646118,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-155-_jpg.rf.b5aa2bc0f605ce496270688f25c29588.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.4370892941951752,0.0,0.0,1.1632644534111023,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-159-_jpg.rf.50943c007f10661bc5dd4fd0656031c7.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.396438479423523,0.0,0.0,1.3052174150943756,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-172-_jpg.rf.c2eb0af91c755fda49c24427e1b0fbf9.jpg,0,Alternaria leaf spot,-1,No detection,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-18-_jpg.rf.2721e59c268c1a9b54d68ea61fd135e9.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.3685872256755829,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-181-_jpg.rf.3b5fc69191057eb24fbb66bffd691923.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,3.426021546125412,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-201-_jpg.rf.f551778990dd7cbdd272f437e0ca7b9f.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.383091390132904,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-204-_jpg.rf.0a9ce1b756c2fc0e5ffcf0996f736423.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.1543565094470978,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-214-_jpg.rf.ca75fc6b68615246129d85fab482ae7f.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.2091877311468124,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-224-_jpg.rf.74f044b07a73eb46773126ff86d95266.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.4206818044185638,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-226-_jpg.rf.e5c61cf06f2d0de2fe15c5bcfbc57260.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.418234407901764,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-244-_jpg.rf.8156d9d8986c3d64957f80cfdd1a5d13.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,2.411931812763214,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-246-_jpg.rf.d9e77bea8192fe9656b4d858ec14b9b1.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.3431434333324432,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-249-_jpg.rf.dcb1ce1a6bc8f944ce35e5bd55ac0a49.jpg,0,Alternaria leaf spot,-1,No detection,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-270-_jpg.rf.7b11c9be7e715053a5ee7f91a6cf418e.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,3.344762474298477,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-276-_jpg.rf.5cf521284399b90d1d037742d7a4dfd8.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,5.424511641263962,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-279-_jpg.rf.842f97ab8f96637fd081eea6fc3eec27.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.448969542980194,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-282-_jpg.rf.8540ecf763f9c54ba70d1fbe1ddbbf8f.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,3.4338171184062958,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-289-_jpg.rf.030a865173069614e285ce1ead3efc1b.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,2.4112927317619324,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-291-_jpg.rf.d7d7483d39ca86ed11c14f3f2224e5d0.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,4.428726255893707,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-30-_jpg.rf.f448281e8226798fd727990823eec8b8.jpg,0,Alternaria leaf spot,-1,No detection,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-309-_jpg.rf.b1c1ef1f41847fb51202f6ba596f3bea.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,2.425451248884201,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-311-_jpg.rf.ac1089ed94839dced1634c02b6de0bde.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,2.424050122499466,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-313-_jpg.rf.d110af09614c991149558cac0b0c811e.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,2.390894889831543,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-350-_jpg.rf.34e7c6ec6afa8346e9f6b29e6c84a770.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,2.416012406349182,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-351-_jpg.rf.a6fe88c9ba6ab00b4bba9855f99f7c77.jpg,0,Alternaria leaf spot,-1,No detection,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-357-_jpg.rf.6cd4cde3d09f2ef9a8d2db4934211b22.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.4138679802417755,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-361-_jpg.rf.b841d694b8f4e45820de96604679de0f.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.3893820941448212,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-368-_jpg.rf.ae4bdf964ac6179251d1d84f7ebd9f4a.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,6.390109032392502,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-370-_jpg.rf.9bb349b59b5e3f9bf8707fe626c85741.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.15467868745327,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-392-_jpg.rf.77200f6d746efe929755f1a81e9464f5.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,9.42447081208229,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-43-_jpg.rf.20cb68db68c58818ae7aa6f091a24f90.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.4029522836208344,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-53-_jpg.rf.5450ecb9a68d96efc86153d9309d36b8.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.3829354345798492,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-57-_jpg.rf.f3756f7278e75061430d9a36cde00d53.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.3437793552875519,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-70-_jpg.rf.104c86a11ede8b1bd91ab6e1dc0d36b5.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.3434171974658966,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-78-_jpg.rf.19dfe1824625a5436f7069cf03a98b4c.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.3300603032112122,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-80-_jpg.rf.6cc5272cf9973e05e6765475887560ec.jpg,0,Alternaria leaf spot,0,Alternaria leaf spot,1.3561309278011322,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-94-_jpg.rf.da8621172afb5df8ba4063f767bbd96d.jpg,0,Alternaria leaf spot,3,Grey spot,0.0,0.0,0.0,1.423991709947586,0.0,0.0,0.0,0.0,0.0
+Alternaria-leaf-spot-96-_jpg.rf.6c8bba9526603873082944755102c2bc.jpg,0,Alternaria leaf spot,3,Grey spot,1.1294034123420715,0.0,0.0,1.2053418904542923,0.0,0.0,0.0,0.0,0.0
+Brown-spot-1-_jpg.rf.ade22b6e9291d989961aeff3acbd04b9.jpg,1,Brown spot,1,Brown spot,0.0,2.436521202325821,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-10-_jpg.rf.327beb4e8b166f954863e37fb4f8e6a6.jpg,1,Brown spot,1,Brown spot,0.0,5.482643365859985,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-108-_jpg.rf.5dbe813dc98878a98db0da3a806170ed.jpg,1,Brown spot,1,Brown spot,0.0,16.43767687678337,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-117-_jpg.rf.b77cc8f37cbd1f7949fc14dcbfe91a73.jpg,1,Brown spot,1,Brown spot,0.0,3.442791074514389,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-136-_jpg.rf.26f48f3f40bc5e82e43aa1b93fd6c9a6.jpg,1,Brown spot,1,Brown spot,0.0,11.441681802272797,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-138-_jpg.rf.8df458e0b2739e1183e930b7840066b5.jpg,1,Brown spot,1,Brown spot,0.0,11.433874249458313,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-142-_jpg.rf.8734316fe878d7a4a40936e1c028a8ac.jpg,1,Brown spot,1,Brown spot,0.0,10.437505513429642,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-148-_jpg.rf.e9c5503e759da410a99b2a6bc559b41b.jpg,1,Brown spot,1,Brown spot,0.0,8.438175469636917,0.0,1.199495866894722,0.0,0.0,0.0,0.0,0.0
+Brown-spot-152-_jpg.rf.607ad4d6f61e414e3a13d24f59bc217f.jpg,1,Brown spot,1,Brown spot,0.0,2.4427180886268616,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-158-_jpg.rf.a747a0a49e45414bed6823ef7af7199a.jpg,1,Brown spot,1,Brown spot,0.0,1.4147122502326965,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-185-_jpg.rf.668fae90421c9458dfc69b8618c76e5f.jpg,1,Brown spot,1,Brown spot,0.0,4.445335537195206,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-191-_jpg.rf.a697779bf537f68df3264a239f33eb7e.jpg,1,Brown spot,1,Brown spot,0.0,5.444225996732712,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-195-_jpg.rf.ef1e2a8d8d07120fcdeee9d7c1eaef61.jpg,1,Brown spot,1,Brown spot,0.0,2.427820563316345,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-198-_jpg.rf.a95ce38d60d4b27f47aa550478797714.jpg,1,Brown spot,1,Brown spot,0.0,2.4477700889110565,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-217-_jpg.rf.c078aee66e164c36dee0273bea6ae290.jpg,1,Brown spot,1,Brown spot,0.0,2.4238371551036835,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-224-_jpg.rf.1913b6bd8652fe940c71b3bb894f6a52.jpg,1,Brown spot,1,Brown spot,0.0,7.419463872909546,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-228-_jpg.rf.83091a75f7dc356ef0e8623404592e32.jpg,1,Brown spot,1,Brown spot,0.0,5.445707768201828,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-23-_jpg.rf.06dcacd514df3c37bf1ff2cc3c068a79.jpg,1,Brown spot,1,Brown spot,0.0,8.25250568985939,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-234-_jpg.rf.53e77cfcc778ea4742ea3fbb27f4ad15.jpg,1,Brown spot,1,Brown spot,0.0,7.428682178258896,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-243-_jpg.rf.c26ba53db4f4d30c12dc873920275c64.jpg,1,Brown spot,1,Brown spot,0.0,6.4387045204639435,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-261-_jpg.rf.cdd82145abe8ef761b11b4d1a92a7d6c.jpg,1,Brown spot,1,Brown spot,0.0,5.429167926311493,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-270-_jpg.rf.d2295633be6418bcfd2b3e58ed487a39.jpg,1,Brown spot,1,Brown spot,0.0,2.441622316837311,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-272-_jpg.rf.7018fcf8fd00ed7066cc81c0554cc98c.jpg,1,Brown spot,1,Brown spot,0.0,10.432567566633224,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-275-_jpg.rf.68b4a1a3d4e05525f1a6b799a6c02d50.jpg,1,Brown spot,1,Brown spot,0.0,2.432693123817444,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-287-_jpg.rf.d79cb21d4d2fdaa8d2845d2b0b967642.jpg,1,Brown spot,1,Brown spot,0.0,3.4426558315753937,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-289-_jpg.rf.edbe5e55dfe2ddabd40616702038616e.jpg,1,Brown spot,1,Brown spot,0.0,1.4305491149425507,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-297-_jpg.rf.0d62657e9a3646d3c2e30502c0fbb724.jpg,1,Brown spot,1,Brown spot,0.0,3.4423508048057556,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-303-_jpg.rf.ef47300833041b5ba02a9c4fcfacd1cb.jpg,1,Brown spot,1,Brown spot,0.0,5.437839984893799,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-321-_jpg.rf.651799f41fd2ece5a217205e65e40482.jpg,1,Brown spot,1,Brown spot,0.0,5.445039063692093,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-357-_jpg.rf.f75ea4cb196cbca9efe8b07904df2086.jpg,1,Brown spot,1,Brown spot,0.0,3.441590666770935,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-406-_jpg.rf.678a7022784ef07770ad1551b756d581.jpg,1,Brown spot,1,Brown spot,0.0,4.442922204732895,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-407-_jpg.rf.a018f07c7820fb970ca2ebd10b5f5800.jpg,1,Brown spot,1,Brown spot,0.0,4.4423843920230865,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-44-_jpg.rf.1eb76aa3d54a4a128c4e7f11c06adcfe.jpg,1,Brown spot,1,Brown spot,0.0,13.438372939825058,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-58-_jpg.rf.dba17dc4d285868786f3fd730eb42a5d.jpg,1,Brown spot,1,Brown spot,0.0,7.443641126155853,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-59-_jpg.rf.35f46e6e924c8bb2e8035f9cf15403bc.jpg,1,Brown spot,1,Brown spot,0.0,7.462321400642395,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-65-_jpg.rf.7fd3f3e2c158fc293dc354cb0b45f420.jpg,1,Brown spot,1,Brown spot,0.0,1.4046209752559662,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-81-_jpg.rf.5d0aa57a63f097edd51bcc5e3e8029b3.jpg,1,Brown spot,1,Brown spot,0.0,8.443305492401123,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Brown-spot-85-_jpg.rf.e35acdf317f2095f80b7ee95892d8a62.jpg,1,Brown spot,1,Brown spot,0.0,9.440482646226883,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1002-_jpg.rf.031637fc6454124a253bfe78440c6bd8.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.418830454349518,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1020-_jpg.rf.ff9f52d9eea0de3f89fce4b2d08c8a04.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4101270735263824,0.0,0.0,0.0,1.1360146403312683,0.0,0.0
+Frogeye-leaf-spot-1023-_jpg.rf.c4c2294fd5cf53fa915fae0c52ab8123.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,5.417810559272766,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1028-_jpg.rf.67249da7708f6f85f95c4548c0a9f574.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.405955284833908,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1051-_jpg.rf.e9f58d8ece5fcffcc6fc93d77aa1308b.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4009379148483276,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1056-_jpg.rf.5bc4e0ae9d06dd12670e513ed99eab2e.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,3.413544327020645,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1066-_jpg.rf.11b48810f922f16e79be9a41fc6b810f.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.3753106892108917,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1072-_jpg.rf.b9364ebdbd3e3c2d2ca3b6ea9d60d2c1.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,6.407010525465012,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-11-_jpg.rf.1a9030a1e4a83b34d5acfc70d480d6ff.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.146037608385086,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-110-_jpg.rf.f88e0221cff8a4d9f4b4c2e3afb613b7.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.4183467626571655,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-111-_jpg.rf.a09daf14fa72d3808539d142eb265b1d.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4193304777145386,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1115-_jpg.rf.7d78cf4a842cfe0c30c91f1d8577d893.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.4194148778915405,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1116-_jpg.rf.3f9fd6451de81e9208166a97272fc4c3.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,3.4294633865356445,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1120-_jpg.rf.62c390880b9ac982ac52ccb0c899a893.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,3.4022421836853027,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1130-_jpg.rf.3058cd666bb7f7a2a9d1df3c57af1909.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4132644534111023,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1189-_jpg.rf.53345d6854628f7125b3fb3a8c7af195.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,4.382042467594147,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-121-_jpg.rf.f0ff1226a404719f4e45a60b82a2706d.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.4193748235702515,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1218-_jpg.rf.6c1e0bbe8858e47864c6741cbcfedc3e.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.3658773601055145,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1224-_jpg.rf.d578988350900b454ef7ec7527634b8e.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4158410131931305,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-128-_jpg.rf.f7028f1efc506e61ed4051407afbf73e.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.3994318544864655,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1280-_jpg.rf.ef3e7dd61ed7f7a5116890564cf1c563.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.2746465504169464,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1314-_jpg.rf.2a647e4926d60526a3d27579bcaff633.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4153936803340912,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1326-_jpg.rf.00094aaf9e7a5c9f9a20eb09838c9262.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4204071462154388,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1332-_jpg.rf.d1325040ea06c15a8150686e8feabfa1.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4309557974338531,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1374-_jpg.rf.c78b90eac97565c75be48485b4b27506.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.3985372185707092,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1538-_jpg.rf.a47cc272489050d44306d24532132bb2.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,4.42134690284729,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1554-_jpg.rf.7cb4c5dbaf495c3601cae02030f8e825.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4094603657722473,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-171-_jpg.rf.e6a02bbcf6673b01da91c8bea3279872.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4265995025634766,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1736-_jpg.rf.94521efe8b80c5c11e7217f26ad9c6ba.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.368945360183716,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1755-_jpg.rf.d03b214e083b24c4b0d9f48882600069.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4018114805221558,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1798-_jpg.rf.05a24fdf7e56de3b690427ef66901eff.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4287327826023102,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1811-_jpg.rf.d0b080117e21e1a661df9f1657096adc.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,3.4098190665245056,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1831-_jpg.rf.24e2928219020a01e4724d25d1146572.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,7.415942668914795,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1832-_jpg.rf.969fb800404ed7cabe2c655726b8a0c2.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.3933392763137817,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1838-_jpg.rf.ed96b78780ed6ecd4cbf9e115cb70cec.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,3.385749250650406,1.1473218500614166,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-186-_jpg.rf.272ffda6da748e25316fb26d6821e846.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.414721727371216,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1862-_jpg.rf.bb0ce61d772bb4982e4da7c1e39315f6.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,4.373451620340347,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1880-_jpg.rf.cc960191b6b7388a1ae865fb1a6c0b62.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4062674641609192,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-194-_jpg.rf.4b818265e08439772d417f20ed197f9a.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.419477254152298,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1952-_jpg.rf.cfbb60cdc4989f530e753bda81f942cc.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,3.4084241092205048,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1960-_jpg.rf.4b1f5898b009e3e6f7df0a9dce6e7545.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,4.426457434892654,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-1988-_jpg.rf.038ab405a16337094e23aa5c4e5bf16f.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.366709053516388,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-2024-_jpg.rf.0594a440dbc2882b8c051ca38a67f486.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.379309803247452,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-2051-_jpg.rf.07bad2b71d8796f6e6f90b0abfbe11c4.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4101502597332,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-2074-_jpg.rf.a213940173074923da595b3da7547787.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.399230659008026,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-211-_jpg.rf.26df78073fe1b2caf902d1fd154f9388.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4249388873577118,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-2141-_jpg.rf.d27e26f8fcb3f9be01f3597ec1e0be13.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,1.2288911938667297,0.0,1.396056890487671,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-2243-_jpg.rf.a11fe6f253d5d7d6fe3122bfa1819c65.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.3984772562980652,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-227-_jpg.rf.20aae6a45a0353a258d4f3d9bc24354b.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.4194185733795166,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-228-_jpg.rf.97cad26892b18a669d7f9e465da96efe.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.39972522854805,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-2294-_jpg.rf.3e10a0edb7db425008eeaafb781cca5f.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4151732623577118,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-232-_jpg.rf.b4bca5151df0db76a06f9c4ef219804f.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,1.4023528695106506,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-2338-_jpg.rf.e5824154168ce46cd1d5d4e461ce77a7.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,3.385901987552643,0.0,0.0,0.0,0.0,0.0,0.0
+Frogeye-leaf-spot-2364-_jpg.rf.7171a44bcc09fb7257b5df64511bbd15.jpg,2,Frogeye leaf spot,2,Frogeye leaf spot,0.0,0.0,2.407807558774948,0.0,0.0,0.0,0.0,0.0,0.0
+Grey-spot-101-_jpg.rf.4dbb81cc3a9664a6058cf4b3fbdd42b5.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4383744895458221,0.0,0.0,0.0,0.0,0.0
+Grey-spot-112-_jpg.rf.0278a3fd50dc5d24b00002013c6842c4.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.381750077009201,0.0,0.0,0.0,0.0,0.0
+Grey-spot-121-_jpg.rf.8f96c00671001a22bda423f4ac0680b2.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4455333054065704,0.0,0.0,0.0,0.0,0.0
+Grey-spot-128-_jpg.rf.7027d4a132dba86b69185a61f1c54d79.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,2.450587719678879,0.0,0.0,0.0,0.0,0.0
+Grey-spot-140-_jpg.rf.ea388c8bf18e68adfecfb720d2db6bfd.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4400576949119568,0.0,0.0,0.0,0.0,0.0
+Grey-spot-158-_jpg.rf.d8b47049ef109fb27127a6b7bac80a8f.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,2.4029717445373535,0.0,0.0,0.0,0.0,0.0
+Grey-spot-17-_jpg.rf.ca8bb28a911f9d11e4c75e4fba6fbe85.jpg,3,Grey spot,3,Grey spot,1.1493120938539505,0.0,0.0,4.372937947511673,0.0,0.0,0.0,0.0,0.0
+Grey-spot-192-_jpg.rf.6b84e2b99e60a6d85de58bc376b0186c.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.423344224691391,0.0,0.0,0.0,0.0,0.0
+Grey-spot-198-_jpg.rf.06e1bcafb827c284f157f02b5c0322fa.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,4.431209832429886,0.0,0.0,0.0,0.0,0.0
+Grey-spot-200-_jpg.rf.2a02d049960335bc9cf361b67fce2c68.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4097434878349304,0.0,0.0,0.0,0.0,0.0
+Grey-spot-223-_jpg.rf.f1b7e857498fc4e12a4584b67ac089fc.jpg,3,Grey spot,3,Grey spot,1.3847682774066925,0.0,0.0,1.427394151687622,0.0,0.0,0.0,0.0,0.0
+Grey-spot-231-_jpg.rf.c34980db694b12c849ca9c8692af2148.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,13.425605028867722,0.0,0.0,0.0,0.0,0.0
+Grey-spot-26-_jpg.rf.da5fd4b58bf528e2f569e990c29fc8cc.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4254525899887085,0.0,0.0,0.0,0.0,0.0
+Grey-spot-260-_jpg.rf.57288e4adefdba011f621bafdd082881.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,2.447962373495102,0.0,0.0,0.0,0.0,0.0
+Grey-spot-266-_jpg.rf.4caebac7aa84652a1d4b28bf201db670.jpg,3,Grey spot,3,Grey spot,1.140870451927185,0.0,0.0,1.4311828911304474,0.0,0.0,0.0,0.0,0.0
+Grey-spot-268-_jpg.rf.46ca4b6edd355aab3e13a8e960b2cf32.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4169286489486694,0.0,0.0,0.0,0.0,0.0
+Grey-spot-269-_jpg.rf.a7f3f668b47706c52af9e9378024f3be.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.40802800655365,0.0,0.0,0.0,0.0,0.0
+Grey-spot-27-_jpg.rf.81734798a745ed16dcb9e58ad4d7064b.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4274944961071014,0.0,0.0,0.0,0.0,0.0
+Grey-spot-273-_jpg.rf.c85a4ddd7990789aa1924a8e83d15046.jpg,3,Grey spot,3,Grey spot,1.2902489602565765,0.0,0.0,3.4365013241767883,0.0,0.0,0.0,0.0,0.0
+Grey-spot-295-_jpg.rf.edd92d5c7393d0a8d259d19d1596c496.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4010265171527863,0.0,0.0,0.0,0.0,0.0
+Grey-spot-30-_jpg.rf.63bd29323bfb1520395f6e1eeb43c567.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.431247055530548,0.0,0.0,0.0,0.0,0.0
+Grey-spot-305-_jpg.rf.dedea2d12098c3fdbc3d8ffd9b96bba2.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4181869626045227,0.0,0.0,0.0,0.0,0.0
+Grey-spot-31-_jpg.rf.f1d4c0181fc3121c87a439b9945def9f.jpg,3,Grey spot,0,Alternaria leaf spot,1.4055013954639435,0.0,0.0,1.1797121465206146,0.0,0.0,0.0,0.0,0.0
+Grey-spot-314-_jpg.rf.e03880ad201daf068b3bbda179aa4aa8.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.401205599308014,0.0,0.0,0.0,0.0,0.0
+Grey-spot-317-_jpg.rf.5f29baea962cc2147aa117be440fb1ff.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.2842860519886017,0.0,0.0,0.0,0.0,0.0
+Grey-spot-318-_jpg.rf.91349c64fc0a7e585075581e93250f8e.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4117374122142792,0.0,0.0,0.0,0.0,0.0
+Grey-spot-327-_jpg.rf.8e63241f6aab97450adcbf92e31480fd.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4290036261081696,0.0,0.0,0.0,0.0,0.0
+Grey-spot-336-_jpg.rf.c4d42c4f65221affa4f393b7e287c2bb.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4069827795028687,0.0,0.0,0.0,0.0,0.0
+Grey-spot-34-_jpg.rf.a12ba89eb9d3354be966e0473a15c1d9.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4271180033683777,0.0,0.0,0.0,0.0,0.0
+Grey-spot-42-_jpg.rf.1f9dde17d812b3b7816a47c640bcf065.jpg,3,Grey spot,3,Grey spot,1.297989159822464,0.0,0.0,1.3267275094985962,0.0,0.0,0.0,0.0,0.0
+Grey-spot-5-_jpg.rf.5a59faae7c8764b31233d7663a41f304.jpg,3,Grey spot,3,Grey spot,0.0,0.0,1.2898204922676086,2.389976739883423,0.0,0.0,0.0,0.0,0.0
+Grey-spot-6-_jpg.rf.fa40b9fc7506569ae9ecfd86b8499eed.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4029329419136047,0.0,0.0,0.0,0.0,0.0
+Grey-spot-60-_jpg.rf.7e608c2825db009bcf3164988e1700ca.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4450695216655731,0.0,0.0,0.0,0.0,0.0
+Grey-spot-71-_jpg.rf.b49dde738f4c0cba1300293c0c1b0c7d.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.43799290060997,0.0,0.0,0.0,0.0,0.0
+Grey-spot-9-_jpg.rf.4c00b411760a26d44e53adbea715ddcd.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,5.430839717388153,0.0,0.0,0.0,0.0,0.0
+Grey-spot-91-_jpg.rf.1744a77bda33b2be99420cf68e8bc547.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,1.4543340802192688,0.0,0.0,0.0,0.0,0.0
+Grey-spot-97-_jpg.rf.de69c5577b2135ea2d9bea281a55a576.jpg,3,Grey spot,3,Grey spot,0.0,0.0,0.0,2.451127290725708,0.0,0.0,0.0,0.0,0.0
+Health-107-_jpg.rf.92730daa2ecfade2ab9d9eae49c1087a.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,4.459362119436264,0.0,0.0,0.0,0.0
+Health-140-_jpg.rf.22d51b44fad1937cc487b0ffa056c68a.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4644666016101837,0.0,0.0,0.0,0.0
+Health-172-_jpg.rf.01237d20d3ed939cacd4da642d0bbbaa.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4612803757190704,0.0,0.0,0.0,0.0
+Health-18-_jpg.rf.ee64983ee0091fc52d033e0e782c315a.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4467382729053497,0.0,0.0,0.0,0.0
+Health-184-_jpg.rf.afec654a0cb8dc1402c0cb63811e4f2b.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4569464921951294,0.0,0.0,0.0,0.0
+Health-197-_jpg.rf.00de32e41a7a2b66f17e1d068c7e23f5.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4562133848667145,0.0,0.0,0.0,0.0
+Health-252-_jpg.rf.ad31505fbb48d41841a69e7a4261eb37.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4443218410015106,0.0,0.0,0.0,0.0
+Health-256-_jpg.rf.29edd6b19caae7301fa4e8dcfa58738a.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,3.4620057940483093,0.0,0.0,0.0,0.0
+Health-257-_jpg.rf.f474bf32e7f477ef85582983e5e83a69.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,2.4661322236061096,0.0,0.0,0.0,0.0
+Health-272-_jpg.rf.8c87091173c8b5ea1f60fb8969e60a2c.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4691720306873322,0.0,0.0,0.0,0.0
+Health-274-_jpg.rf.0c4cc01def4e061f69422c39c021779b.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.458816647529602,0.0,0.0,0.0,0.0
+Health-278-_jpg.rf.b8e2c7da33f6e53800e6807fc55056be.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4580316543579102,0.0,0.0,0.0,0.0
+Health-302-_jpg.rf.41866b6bd44c2671de49bde3af44b8f5.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4524695575237274,0.0,0.0,0.0,0.0
+Health-319-_jpg.rf.7268d3fe1021cb44fd60ecac4746783b.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.454077422618866,0.0,0.0,0.0,0.0
+Health-33-_jpg.rf.91453e621411c15d8c7e0769ed37912b.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4706673324108124,0.0,0.0,0.0,0.0
+Health-338-_jpg.rf.c5622f3e031f51fefab89f96062d2047.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4642424583435059,0.0,0.0,0.0,0.0
+Health-339-_jpg.rf.51915dc05b847fa8ea6e39cc0dfccfc5.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4577206075191498,0.0,0.0,0.0,0.0
+Health-357-_jpg.rf.76189a15d591ad3e9892c552d758bd96.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,2.468126505613327,0.0,0.0,0.0,0.0
+Health-361-_jpg.rf.e5f88517b8854ea35226f8f320b8388e.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4693472683429718,0.0,0.0,0.0,0.0
+Health-394-_jpg.rf.f8c811fb9ef60edf5418e75c587fa5db.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4656283259391785,0.0,0.0,0.0,0.0
+Health-4-_jpg.rf.97d6697d4ee3f2a8ca62765ebb265704.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4505230784416199,0.0,0.0,0.0,0.0
+Health-401-_jpg.rf.db48dedc64a24056b7e0916c4cdcba97.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4600065052509308,0.0,0.0,0.0,0.0
+Health-407-_jpg.rf.8f0c5a9e13717cde86d2f0392a90c7dd.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.461885690689087,0.0,0.0,0.0,0.0
+Health-427-_jpg.rf.1540c66a4db9a24fb033abf27e4a8318.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4621767699718475,0.0,0.0,0.0,0.0
+Health-442-_jpg.rf.36ebed323c359406c01b2c0628a8df92.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,2.4599326252937317,0.0,0.0,0.0,0.0
+Health-466-_jpg.rf.08049d1b37afd2e8df6c171856203ff1.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.457078456878662,0.0,0.0,0.0,0.0
+Health-467-_jpg.rf.f05617d04c9bd6105b615460ab509ee5.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4649736285209656,0.0,0.0,0.0,0.0
+Health-469-_jpg.rf.2292fc3d996d1818dda6eba7e5bd6459.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.470800906419754,0.0,0.0,0.0,0.0
+Health-485-_jpg.rf.9822555d694168e9b5aebd0ec768f692.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,2.451059639453888,0.0,0.0,0.0,0.0
+Health-493-_jpg.rf.4c6c953dbebda714ee296e922a21a769.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.465755045413971,0.0,0.0,0.0,0.0
+Health-497-_jpg.rf.ae2ffe33b8f91f091792aa3b0f1f1f9b.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,2.4684710800647736,0.0,0.0,0.0,0.0
+Health-508-_jpg.rf.a47798d8b7f6c1370389c2f42b086861.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4576972723007202,0.0,0.0,0.0,0.0
+Health-51-_jpg.rf.d228b2c8c776515108d276c8f2b52803.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,2.4394381940364838,0.0,0.0,0.0,0.0
+Health-511-_jpg.rf.3caf4af49c6cf82b1e923e86622ca761.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4535642266273499,0.0,0.0,0.0,0.0
+Health-515-_jpg.rf.e851acc488ffb43813b0382777186959.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.451398879289627,0.0,0.0,0.0,0.0
+Health-66-_jpg.rf.9a452c0c92fa40c66c25f47dac319155.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4604541957378387,0.0,0.0,0.0,0.0
+Health-75-_jpg.rf.8082883b71d0cd93f98115cdad9f112f.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4241607785224915,0.0,0.0,0.0,0.0
+Health-84-_jpg.rf.2a59badfaf2032220dd60f56ab07b37b.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4644606113433838,0.0,0.0,0.0,0.0
+Health-9-_jpg.rf.5c49b6d9297c75b25e9e5a504c6c4eef.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4614055752754211,0.0,0.0,0.0,0.0
+Health-91-_jpg.rf.917df9a675e92f07d2597551dd6b563f.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4593059122562408,0.0,0.0,0.0,0.0
+Health-96-_jpg.rf.ab5181113054a9462f1e5fce7f06809f.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4622064530849457,0.0,0.0,0.0,0.0
+Health-98-_jpg.rf.61f365125493ecfdaf6843ce56c86daa.jpg,4,Healthy,4,Healthy,0.0,0.0,0.0,0.0,1.4702154695987701,0.0,0.0,0.0,0.0
+Mosaic-106-_jpg.rf.29a3c2926d271190de6cf8e4c3aab78b.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.410082221031189,0.0,0.0,0.0
+Mosaic-107-_jpg.rf.71b617252d6ee0d9c6e01f753d0fe1fb.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4067147374153137,0.0,0.0,0.0
+Mosaic-149-_jpg.rf.165436ccc40978bd334cf5bb88412acf.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.463909238576889,0.0,0.0,0.0
+Mosaic-192-_jpg.rf.c8eba2e41c6d937aa4b80ba45eec8a19.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4408636391162872,0.0,0.0,0.0
+Mosaic-200-_jpg.rf.0b201a1695172697ab74af3dd8851109.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4516881704330444,0.0,0.0,0.0
+Mosaic-205-_jpg.rf.881da957e116f07f34a5fa6cc037203f.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4209070205688477,0.0,0.0,0.0
+Mosaic-209-_jpg.rf.0a37d80193aaee6a752e94947050bedd.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4468142688274384,0.0,0.0,0.0
+Mosaic-217-_jpg.rf.ef170d326b16e868f76edeb3e0c9fe4c.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4052700698375702,0.0,0.0,0.0
+Mosaic-22-_jpg.rf.2b42825e84ba302df1bc8810354a034d.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4141609966754913,0.0,0.0,0.0
+Mosaic-220-_jpg.rf.f1d4bddd32933160dcb1a75a1eab8c66.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4540282487869263,0.0,0.0,0.0
+Mosaic-226-_jpg.rf.e5fb01a6b05a094ca66d3a7353e4fb77.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4392935931682587,0.0,0.0,0.0
+Mosaic-233-_jpg.rf.48d16f7989191435d862c804b7199a94.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.467979371547699,0.0,0.0,0.0
+Mosaic-244-_jpg.rf.a793acc0856cb44b6796e716e09210f6.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.445504903793335,0.0,0.0,0.0
+Mosaic-253-_jpg.rf.991462e0bc63d5927753b9531c735103.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,2.4536843299865723,0.0,0.0,0.0
+Mosaic-254-_jpg.rf.9897966f42a0d57c0eeb864c00ff3786.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4601372182369232,0.0,0.0,0.0
+Mosaic-27-_jpg.rf.53da8eb2d993d12d2e8f7c03846a6034.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.2785761654376984,0.0,0.0,0.0
+Mosaic-271-_jpg.rf.a7b31a5735e7a776463b7ebdd6978ef8.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,3.467759132385254,0.0,0.0,0.0
+Mosaic-272-_jpg.rf.76c9c9bba04d6c18dd56662b07dfec47.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,4.46799436211586,0.0,0.0,0.0
+Mosaic-301-_jpg.rf.62fb0c0fc19649ed2393cd87dd07a22c.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4628633260726929,0.0,0.0,0.0
+Mosaic-302-_jpg.rf.82c45eabafa5c05a4625c5a28f7c1e9e.jpg,5,Mosaic,5,Mosaic,1.169812634587288,0.0,0.0,0.0,0.0,1.464901626110077,0.0,0.0,0.0
+Mosaic-314-_jpg.rf.318bb4b158f11b096494bebfe55fdc07.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4641312062740326,0.0,0.0,0.0
+Mosaic-316-_jpg.rf.ce495c2c7a04cf84ab96f3b4b98e2783.jpg,5,Mosaic,5,Mosaic,1.1389371454715729,0.0,0.0,0.0,0.0,1.4570511877536774,0.0,0.0,0.0
+Mosaic-340-_jpg.rf.9a8657a023fd9ef9606ba7b8ec2f6e63.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4647307097911835,0.0,0.0,0.0
+Mosaic-346-_jpg.rf.09719d72d30c9d35260121468efdd5a9.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4585370123386383,0.0,0.0,0.0
+Mosaic-352-_jpg.rf.6869b98fbc9ae2e4b2d4507b089cc10f.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,2.4676307439804077,0.0,0.0,0.0
+Mosaic-39-_jpg.rf.8659571c51a235dfa827837f3ce10952.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4560872316360474,0.0,0.0,0.0
+Mosaic-51-_jpg.rf.370e959277d27b4266fec6e896f7629d.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4648707807064056,0.0,0.0,0.0
+Mosaic-63-_jpg.rf.0705e912f598bd0c42718dd5ecd52dfd.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4473595023155212,0.0,0.0,0.0
+Mosaic-73-_jpg.rf.d68d2f1b36fd2203a1615ff711de8312.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.3411722779273987,0.0,0.0,0.0
+Mosaic-81-_jpg.rf.27be1605d95f11f59b780bdd258cb96a.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.3612182438373566,0.0,0.0,0.0
+Mosaic-84-_jpg.rf.4f5b8272c1f995253d9f5d9bce547869.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.4483466148376465,0.0,0.0,0.0
+Mosaic-96-_jpg.rf.3bc4313994d0dbd1f339feb1f482d79c.jpg,5,Mosaic,5,Mosaic,0.0,0.0,0.0,0.0,0.0,1.329522967338562,0.0,0.0,0.0
+Powdery-mildew-1207-_jpg.rf.14c287e0c1a7f290b70e6b9c1d17223c.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4426937401294708,0.0,0.0
+Powdery-mildew-1209-_jpg.rf.a773de5fe2fa31c56d1580b706c09b62.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.3802598714828491,0.0,0.0
+Powdery-mildew-1221-_jpg.rf.bdadd4850aefd7c4fdc5c4646ec0d940.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.423864245414734,0.0,0.0
+Powdery-mildew-1229-_jpg.rf.524dbf86ffb1c4c740d9d2f5a4435e06.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4501575827598572,0.0,0.0
+Powdery-mildew-1245-_jpg.rf.f252281af0419f1822c261627134decf.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.447648137807846,0.0,0.0
+Powdery-mildew-1247-_jpg.rf.340122e5a479d201ebc526cc2dbe8d8c.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4407312870025635,0.0,0.0
+Powdery-mildew-1257-_jpg.rf.3eb01cb06cafca6b5c760e82d8393ad8.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.3505301475524902,0.0,0.0
+Powdery-mildew-1261-_jpg.rf.9f6f9d3c36deb88d6895a259c3a9e3d5.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4446318745613098,0.0,0.0
+Powdery-mildew-1287-_jpg.rf.b931d0e806e4a9a9c8d8d12cfb8f7f40.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4457984268665314,0.0,0.0
+Powdery-mildew-1292-_jpg.rf.2df30ccb72d452c187f274f934a729e4.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4354422986507416,0.0,0.0
+Powdery-mildew-1299-_jpg.rf.725ccb68c9578e29f4ace913170ac882.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.4442688524723053,0.0,0.0
+Powdery-mildew-1340-_jpg.rf.301245161bf02048706c7feccb52f59e.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4196583032608032,0.0,0.0
+Powdery-mildew-1368-_jpg.rf.0ff020a6ce6ed4da7bef8a368439efbb.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.4393500089645386,0.0,0.0
+Powdery-mildew-1369-_jpg.rf.5fa7e887d7d8af1c54ae03954d0d7461.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.4282554984092712,0.0,0.0
+Powdery-mildew-1482-_jpg.rf.a1172e201d9b3ddc05e9e8711960a390.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4393743872642517,0.0,0.0
+Powdery-mildew-1498-_jpg.rf.a0af5e855e1bf63d211ecaad87d3addc.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4423249661922455,0.0,0.0
+Powdery-mildew-1524-_jpg.rf.ad3654262864f4319c6449c86324b828.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4140478074550629,0.0,0.0
+Powdery-mildew-1580-_jpg.rf.8dfa187ad63571a42af788bc4fd1329c.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4147376418113708,0.0,0.0
+Powdery-mildew-1583-_jpg.rf.945cbe63916b2804c25e5bb9468da820.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4508197605609894,0.0,0.0
+Powdery-mildew-1608-_jpg.rf.6c9d29dce9dda9f6a31b511e24ff017c.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.4424196779727936,0.0,0.0
+Powdery-mildew-1636-_jpg.rf.e2e7e69819f5d19a1353a6f67fc6ab1a.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4376442432403564,1.4235483407974243,0.0
+Powdery-mildew-1651-_jpg.rf.d1b43029b5a32e071534ed954b6b1c17.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4423750638961792,0.0,0.0
+Powdery-mildew-1671-_jpg.rf.5369c27b6b190faf79b29f2950c60450.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.3870345652103424,0.0,0.0
+Powdery-mildew-1672-_jpg.rf.5b1b63dc75dd52e54679187cc1285619.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4381686747074127,0.0,0.0
+Powdery-mildew-1684-_jpg.rf.c74fd2d183c5ed4384850c7ac2bbe353.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4468673765659332,0.0,0.0
+Powdery-mildew-1732-_jpg.rf.095ced073373753c6653bdd20b6fae7f.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.4167793095111847,0.0,0.0
+Powdery-mildew-1739-_jpg.rf.eef6f4632d84c13da2850857aafa00de.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.456140160560608,0.0,0.0
+Powdery-mildew-1774-_jpg.rf.c52a489b3c61cbb8e90c1ef5b9677935.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4117674827575684,0.0,0.0
+Powdery-mildew-1796-_jpg.rf.4aa1f4919fae27ba9011784cbf5814eb.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.4381906986236572,0.0,0.0
+Powdery-mildew-1818-_jpg.rf.07beace7395d3f456dfe62852f3cd40d.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.3505333960056305,0.0,0.0
+Powdery-mildew-1835-_jpg.rf.1114b4cdec08ae48a7f5d02e93b3a818.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.4454788267612457,0.0,0.0
+Powdery-mildew-1863-_jpg.rf.769451799e8e6f395466065a8ffd478a.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4511896967887878,0.0,0.0
+Powdery-mildew-1873-_jpg.rf.dd540ad0f075c8fe94711d6865b9c5ed.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4036611318588257,0.0,0.0
+Powdery-mildew-1967-_jpg.rf.0a372368dd8574c59124a6329ad78584.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4372541010379791,0.0,0.0
+Powdery-mildew-2001-_jpg.rf.b61f416746fddd6a68c12b5081472a4f.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4189869463443756,0.0,0.0
+Powdery-mildew-2098-_jpg.rf.e0b4266463e2d972b80af9ef3f512e4d.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4183927476406097,0.0,0.0
+Powdery-mildew-2127-_jpg.rf.e8b42f59c019db48d0d38aebb8f55c58.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,3.4268215894699097,0.0,0.0
+Powdery-mildew-2147-_jpg.rf.b85045a1d9102d1583bbea912fce396f.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,3.2487650960683823,0.0,0.0
+Powdery-mildew-2154-_jpg.rf.1c6ef7d6a690611927113b0bf0cdabca.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.41941499710083,0.0,0.0
+Powdery-mildew-2182-_jpg.rf.2aecb3693e510d3336025e70ab2e3fa5.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.393469959497452,0.0,0.0
+Powdery-mildew-2191-_jpg.rf.8bf567f13aa0908bc07dd0e531f4489b.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4388132989406586,0.0,0.0
+Powdery-mildew-2210-_jpg.rf.893c47173e6f371323b7e364a8eef6eb.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4221503138542175,0.0,0.0
+Powdery-mildew-2227-_jpg.rf.5ca4a8690eb47226d4e8b52f00cbd7de.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4159438610076904,0.0,0.0
+Powdery-mildew-2232-_jpg.rf.171a88ac896a7b2df3497c916142d5ba.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4427002370357513,0.0,0.0
+Powdery-mildew-2245-_jpg.rf.79d61d90f29d7c26ee1e5f78e75180d1.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.438380628824234,0.0,0.0
+Powdery-mildew-2247-_jpg.rf.dd9f05963e0d4099bd701fd9bc95c8f4.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.4391482770442963,0.0,0.0
+Powdery-mildew-2257-_jpg.rf.7eeef310594cb26d16ab8474a4b3bcf4.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4324626922607422,0.0,0.0
+Powdery-mildew-2279-_jpg.rf.92068226d875ac4c3f0ed375ee34c032.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.451097160577774,0.0,0.0
+Powdery-mildew-2288-_jpg.rf.51268ff1f0744ad1b726d20436dc9589.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4443957209587097,0.0,0.0
+Powdery-mildew-2297-_jpg.rf.afaca8b3038f7f23829c9a55b36f6e6e.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.421643018722534,0.0,0.0
+Powdery-mildew-2299-_jpg.rf.1f87d7fec81f3c9ae3c9966ef2a8dd5e.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4467133283615112,0.0,0.0
+Powdery-mildew-2313-_jpg.rf.2bd333f6004e9634f043b6aabae5f08b.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4356113970279694,0.0,0.0
+Powdery-mildew-2314-_jpg.rf.2d9206631e23d2859f2e5932b02d26b1.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,2.41118124127388,0.0,0.0
+Powdery-mildew-2320-_jpg.rf.62f18c587c866203e373e470ffe3ab73.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.448388248682022,0.0,0.0
+Powdery-mildew-2322-_jpg.rf.7509d42154103723a7fc409db3f808e5.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4288526475429535,0.0,0.0
+Powdery-mildew-2340-_jpg.rf.0da753d0ecec54316bfc6ba0af942e00.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4408808946609497,0.0,0.0
+Powdery-mildew-2343-_jpg.rf.84e677d5d7ede4f1d47a53e4e2f73e60.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.433747798204422,0.0,0.0
+Powdery-mildew-2350-_jpg.rf.71f768c0ee62193cc1bd94466aa5d0ae.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4133596420288086,0.0,0.0
+Powdery-mildew-2359-_jpg.rf.87d7a1766d602d4ff3ad5165085a0a55.jpg,6,Powdery mildew,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.4239850640296936,0.0,0.0
+Rust-1041-_jpg.rf.d427d4143b8bf5d12e0e99a0bb56a95c.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.442149043083191,0.0
+Rust-1052-_jpg.rf.a8ec80dbed95e6b7c56e7fd25d5c727b.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.442402273416519,0.0
+Rust-1054-_jpg.rf.dd10f68c145656757fa90cf88a4e4ccb.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4209779500961304,0.0
+Rust-1114-_jpg.rf.49d41ee15b5d8e7a53810d3ef11b0da0.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.429312825202942,0.0
+Rust-112-_jpg.rf.38fb47870225221fb2f303689b9c4f9a.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4438081681728363,0.0
+Rust-1129-_jpg.rf.2f278490aaefa3542335ed9ddf38c43e.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4337851703166962,0.0
+Rust-1140-_jpg.rf.0ad385314abf6d604bcd8c539f79ee96.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4425414204597473,0.0
+Rust-1150-_jpg.rf.d1f0d09e7b77942390a942d94f8b1a6b.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4503297805786133,0.0
+Rust-1151-_jpg.rf.02784fc99e4ac65e3af36da86e263bfb.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.4340446293354034,0.0
+Rust-1202-_jpg.rf.f8c86544228760399f3ba3c12d5012d5.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4467693865299225,0.0
+Rust-1203-_jpg.rf.1dc4ce63ab7d0230e2e72a02e496f35d.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4519394040107727,0.0
+Rust-1207-_jpg.rf.d7689d558c0c1bda6275b5ff4b79e6ff.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3968473970890045,0.0
+Rust-1221-_jpg.rf.476d799326981657c1c670f39c002dc3.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4468382000923157,0.0
+Rust-1225-_jpg.rf.6c612534fe518fb4cd609ace193c7f89.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.441247582435608,0.0
+Rust-1245-_jpg.rf.2c0d7c143c9a16fb64b89299cc04ec08.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.444625973701477,0.0
+Rust-1287-_jpg.rf.2f2049c41b76bf3feb497d65d0dcbf8d.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4196285605430603,0.0
+Rust-1309-_jpg.rf.3b117b582599d9e934cdd8b2319387f8.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.4088853299617767,0.0
+Rust-1339-_jpg.rf.48c55528039d3555cdbbbaf6334881a3.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4573584496974945,0.0
+Rust-1340-_jpg.rf.5d54f96b3ba8172759e7679e04ce44ca.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.457387387752533,0.0
+Rust-1346-_jpg.rf.7335f84ef6163bdf92db848652366a8c.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.456272840499878,0.0
+Rust-1359-_jpg.rf.939bf52db73b528c0290f1ddc9f09ae5.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.425136238336563,0.0
+Rust-1374-_jpg.rf.06ccb47ae5fb19c8dec69a6ff8eee083.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4459826350212097,0.0
+Rust-1432-_jpg.rf.811deae46c0a82f78269882942162367.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4465620815753937,0.0
+Rust-1436-_jpg.rf.02d2b8d68a40d1d094b4cdce2c55ef4e.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4282006919384003,0.0
+Rust-1485-_jpg.rf.c483bae3d6b91a44da82e3d5d61cc742.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.44244584441185,0.0
+Rust-1506-_jpg.rf.08ae36cd09c9ea45f1445e5add9c1c65.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4410223364830017,0.0
+Rust-1514-_jpg.rf.d5b9b4106b52de5deba52973c7aeb1a6.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4495386183261871,0.0
+Rust-1522-_jpg.rf.f8a1b108b7099826fc1d0b02a76c6a79.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4424770772457123,0.0
+Rust-1523-_jpg.rf.83ea73ced90398415abfc6e412fb9ce2.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.442128986120224,0.0
+Rust-1607-_jpg.rf.7ce1569b49205c5525df4f81e3054404.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.441444247961044,0.0
+Rust-1622-_jpg.rf.4dbcdf0a3cabdf974339bba4fa48b54d.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.438482016324997,0.0
+Rust-1625-_jpg.rf.ae71f6d0bf0995cf9ffbe20cd0573a9c.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4420661330223083,0.0
+Rust-1629-_jpg.rf.bdf7f2d3d41c8d5121e6ecfa9dd373ad.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.44596329331398,0.0
+Rust-1691-_jpg.rf.5546f4d27933aa0aad9458a55f6033d2.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3402722477912903,0.0
+Rust-1709-_jpg.rf.f34322813fe68596ce4244356e42cb13.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4489962756633759,0.0
+Rust-1726-_jpg.rf.d773c384a67de38e57c10de2788ce802.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4284693002700806,0.0
+Rust-1761-_jpg.rf.bf38a8fc701520993f996815e4542b0a.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.44609734416008,0.0
+Rust-1788-_jpg.rf.2cd581604b47a972f31d733fd0aca870.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4393536746501923,0.0
+Rust-1882-_jpg.rf.0a5391ac2950e4992cb5c4ce5ade23d6.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4505378305912018,0.0
+Rust-1902-_jpg.rf.a55cacc969626b5b34418b13cbca2d84.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7.444708526134491,0.0
+Rust-1911-_jpg.rf.b1895e9a9aed0b6ac62ac6061548564a.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.428879737854004,0.0
+Rust-1929-_jpg.rf.c2cdf89e884584470eef938593f2afd5.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3441838920116425,0.0
+Rust-1933-_jpg.rf.0691c145a08bd1a5f04bed18e3097725.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.438432812690735,0.0
+Rust-1943-_jpg.rf.11ba6635a298c8166a2647f9b1332a29.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.426154613494873,0.0
+Rust-196-_jpg.rf.462589f4b07d79c4c3a406a86285acda.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6.430884510278702,0.0
+Rust-2061-_jpg.rf.72bd1d7d5fe6f5040237a6ee68e6af71.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4286881387233734,0.0
+Rust-2064-_jpg.rf.7c4ced9e804019823a67f40db3bb5a5a.jpg,7,Rust,7,Rust,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4201779663562775,0.0
+Scab-1181-_jpg.rf.ee04d8452b585de6be3d990d37673d7f.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.415759116411209
+Scab-1221-_jpg.rf.e9f08b221bc6ee06669808ad14d7f45a.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4068547189235687
+Scab-1265-_jpg.rf.5db15da9746558f39a3a01146342a53b.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2497835904359818
+Scab-1324-_jpg.rf.f8bae2a98d36999e3cfe6c09fc5f936e.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3905209600925446
+Scab-1377-_jpg.rf.5e06f070d4c0118dbb9e7d5de305f480.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4026753306388855
+Scab-139-_jpg.rf.7b529bfd03071bb537454c22f589d6f2.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4417849779129028
+Scab-14-_jpg.rf.c7aa046c085314107d15c4af7dc984ce.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4123731553554535
+Scab-1417-_jpg.rf.bb323c263c23e5817dd5dedbc61e8ed9.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3752085268497467
+Scab-1438-_jpg.rf.2ccc12990d8829089ead23d041b59cff.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4028103351593018
+Scab-1473-_jpg.rf.efd3c87b54ea9ea59b1920781e75b162.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4150207340717316
+Scab-1474-_jpg.rf.7eb6218259284f0edb205511a3cf71c9.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4202058017253876
+Scab-1475-_jpg.rf.2b793188eba75249db2eb242888e0cac.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4095293283462524
+Scab-1530-_jpg.rf.b844d6dabc475150f25591eb176dc630.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.365040898323059
+Scab-1586-_jpg.rf.453484dd3099e2b1bacc669836a4b02c.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.2256388068199158
+Scab-1617-_jpg.rf.a3ba6b3dce77ad491ab22c1d13f06564.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.357545167207718
+Scab-1667-_jpg.rf.513fde8c1e020fd8e4cb08ff45f24dc5.jpg,8,Scab,-1,No detection,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Scab-1687-_jpg.rf.5ccdf6d6f452dc370ac75bf660a7fe77.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2672613561153412
+Scab-1698-_jpg.rf.c58abb45ae63f518e29c65dc0eca312b.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2522162199020386
+Scab-1714-_jpg.rf.3c5a8bccc613d8fcedd2ee7660bd4527.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.400234192609787
+Scab-1731-_jpg.rf.5836fdea960b3f9f576227861a81b40a.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3556324541568756
+Scab-1758-_jpg.rf.62be0e48246575f85584f869a33b03a0.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3243231177330017
+Scab-1766-_jpg.rf.1bb844dd6205159ee66bb48c640af235.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3692542612552643
+Scab-1771-_jpg.rf.425fbf8f67c0be55fa482f98e51f5caf.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.340558111667633
+Scab-1780-_jpg.rf.62fd7fb9f85025c216cb67a50610fe87.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3345885872840881
+Scab-180-_jpg.rf.f14903d3a34f158a93809bad56a44a2b.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3928129971027374
+Scab-1807-_jpg.rf.c0554fbc24ef487709ba681a8f0a07c0.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.373193621635437
+Scab-1816-_jpg.rf.4c4f777654991d270f2f45f3e7fd2f88.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.2455692440271378
+Scab-1856-_jpg.rf.8aa66df1436790ea1a22557d06f0238d.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.15414859354496
+Scab-1890-_jpg.rf.1160bddbddd96bc6a4e9864a36b74c37.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2313193082809448
+Scab-1943-_jpg.rf.6796a1494a9f540341a09522cd91e5ff.jpg,8,Scab,-1,No detection,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Scab-1950-_jpg.rf.48b2ed303914a06b3ddb2c98e8be00ef.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3852416574954987
+Scab-2010-_jpg.rf.8c8c16e1f979572025f3648c88f11ca9.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.372101068496704
+Scab-2013-_jpg.rf.88a30b9f5413305492cb1184396dbac6.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3923766314983368
+Scab-2170-_jpg.rf.84b4e64191070f635f6ad2dc6e9c0158.jpg,8,Scab,-1,No detection,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Scab-2173-_jpg.rf.4da051c91c92fad945a3eeef500aaf77.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3809831738471985
+Scab-2188-_jpg.rf.0c44c3f09c563f57ca6a3f1b18bab140.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3868878185749054
+Scab-224-_jpg.rf.fd7b4a03abbbc273607768940cad28d7.jpg,8,Scab,4,Healthy,0.0,0.0,0.0,0.0,1.4600024223327637,0.0,0.0,0.0,0.0
+Scab-2240-_jpg.rf.70cc35e2a86f67f5d564ab0d54b18dac.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.41335791349411
+Scab-2243-_jpg.rf.698a0e32c3e8ea7b9f70c75b066ecaa7.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3554056286811829
+Scab-2250-_jpg.rf.47df718553656c777e28d8d60f4e7d31.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3026120364665985
+Scab-2251-_jpg.rf.d3d372d082c89fb138afcf7252445ee6.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.2937412858009338
+Scab-2253-_jpg.rf.2a306576046f4efbc4cfc38549e22a5d.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.2736557126045227
+Scab-2268-_jpg.rf.0394a8352e591175fa550fcb6f4bedf1.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.339451640844345
+Scab-2280-_jpg.rf.a4f625da8f4255f046b3c9cb4987425b.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.365973800420761
+Scab-2315-_jpg.rf.39981ed24ef748bf1f73cecc1b32f510.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3188901543617249
+Scab-2328-_jpg.rf.829017758fd5e7f5a143880aa46cbd38.jpg,8,Scab,6,Powdery mildew,0.0,0.0,0.0,0.0,0.0,0.0,1.136550322175026,0.0,0.0
+Scab-2338-_jpg.rf.f4af48a8a765fe125468e2b6f0ef0dee.jpg,8,Scab,-1,No detection,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Scab-2359-_jpg.rf.7f8a1bf773ba849d233ef014e5143c96.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3367101550102234
+Scab-2387-_jpg.rf.ca072787a8cccb1f472ff1076b83421c.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3864194452762604
+Scab-2391-_jpg.rf.2c7f3a1fb61828aee2a8e9eb98ff9bb9.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.2163648307323456
+Scab-2417-_jpg.rf.24097045c151530c9c60738a78016ea9.jpg,8,Scab,8,Scab,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3683323562145233

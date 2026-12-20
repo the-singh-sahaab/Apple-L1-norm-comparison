@@ -1,0 +1,78 @@
+{
+  "split": "val",
+  "images": 802,
+  "checkpoint": "/mnt/vast-kisski/home/rahul.neware/u34963/jupyterhub-gwdg/recon/efficientnet-b0-20261213-191512-477349/best.pt",
+  "checkpoint_epoch": 13,
+  "loss": 0.087576124658332,
+  "accuracy": 0.9788029925187033,
+  "macro_f1": 0.9748378156944129,
+  "classification_report": {
+    "Alternaria leaf spot": {
+      "precision": 0.9833333333333333,
+      "recall": 0.855072463768116,
+      "f1-score": 0.9147286821705426,
+      "support": 69.0
+    },
+    "Brown spot": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 85.0
+    },
+    "Frogeye leaf spot": {
+      "precision": 0.97,
+      "recall": 0.9897959183673469,
+      "f1-score": 0.9797979797979798,
+      "support": 98.0
+    },
+    "Grey spot": {
+      "precision": 0.8714285714285714,
+      "recall": 0.9682539682539683,
+      "f1-score": 0.9172932330827067,
+      "support": 63.0
+    },
+    "Healthy": {
+      "precision": 0.990909090909091,
+      "recall": 0.9819819819819819,
+      "f1-score": 0.9864253393665159,
+      "support": 111.0
+    },
+    "Mosaic": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 67.0
+    },
+    "Powdery mildew": {
+      "precision": 0.9895833333333334,
+      "recall": 0.9895833333333334,
+      "f1-score": 0.9895833333333334,
+      "support": 96.0
+    },
+    "Rust": {
+      "precision": 0.9901960784313726,
+      "recall": 0.9901960784313726,
+      "f1-score": 0.9901960784313726,
+      "support": 102.0
+    },
+    "Scab": {
+      "precision": 0.9910714285714286,
+      "recall": 1.0,
+      "f1-score": 0.9955156950672646,
+      "support": 111.0
+    },
+    "accuracy": 0.9788029925187033,
+    "macro avg": {
+      "precision": 0.9762802040007923,
+      "recall": 0.974987082681791,
+      "f1-score": 0.9748378156944129,
+      "support": 802.0
+    },
+    "weighted avg": {
+      "precision": 0.9798127651650095,
+      "recall": 0.9788029925187033,
+      "f1-score": 0.9787049994966703,
+      "support": 802.0
+    }
+  }
+}
