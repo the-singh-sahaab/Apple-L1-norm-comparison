@@ -4,14 +4,14 @@ Computes exact PyTorch autograd Grad-CAM maps by differentiating the sparse
 L1-OvR Logistic Regression class logit s_k(x) directly back through the frozen
 YOLOv8m multi-scale backbone layers [1, 3, 5, 7, 9] (GAP + GMP pooling).
 
-Outputs saved to draft_figures/:
-  - fig12_gradcam_9classes_grid.png
-  - fig13_gradcam_error_diagnosis.png
-  - fig14_gradcam_faithfulness_and_layer_energy.png
+Outputs saved to figures/:
+  - gradcam_multiscale_9classes.png
+  - gradcam_boundary_error_diagnosis.png
+  - gradcam_deletion_faithfulness.png
   - gradcam_faithfulness_metrics.json
 
 Usage (default uses clean banner-cropped val images in workspace):
-  python generate_gradcam_yolov8_l1norm.py
+  python src/explainability/generate_gradcam.py
 """
 import argparse
 import json
@@ -30,7 +30,7 @@ from ultralytics.data.augment import LetterBox
 
 warnings.filterwarnings("ignore")
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 CLASSES = [
     "Alternaria leaf spot", "Brown spot", "Frogeye leaf spot", "Grey spot",
     "Healthy", "Mosaic", "Powdery mildew", "Rust", "Scab"
@@ -185,13 +185,13 @@ def find_image_file(img_dir: Path, stem_name: str) -> Path:
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--image-dir", type=Path, default=ROOT / "efficientnet-b0-20261213-191512-477349/predictions_val")
-    parser.add_argument("--out-dir", type=Path, default=ROOT / "draft_figures")
+    parser.add_argument("--image-dir", type=Path, default=ROOT / "experiments/cnn_baselines/efficientnet_b0/predictions_val")
+    parser.add_argument("--out-dir", type=Path, default=ROOT / "figures")
     parser.add_argument("--crop-banner", action="store_true", default=True)
     args = parser.parse_args()
     args.out_dir.mkdir(parents=True, exist_ok=True)
 
-    l1_dir = ROOT / "yolov8-l1norm-20261211-002330-396249"
+    l1_dir = ROOT / "experiments/proposed/yolov8m_l1norm"
     engine = Yolov8L1GradCAM(l1_dir / "detector/weights/best.pt", l1_dir / "hybrid_model.joblib")
 
     # Select 1 high-confidence clean image per class using saved features_val.npz
@@ -256,7 +256,7 @@ def main():
         "(Clean Banner-Cropped Validation Images; Gradients Backpropagated from Sparse L1-OvR Class Logit)",
         fontsize=13.2, fontweight="bold", y=0.922,
     )
-    fig12.savefig(args.out_dir / "fig12_gradcam_9classes_grid.png", dpi=240, bbox_inches="tight", facecolor="white")
+    fig12.savefig(args.out_dir / "gradcam_multiscale_9classes.png", dpi=240, bbox_inches="tight", facecolor="white")
     plt.close(fig12)
 
     # -----------------------------------------------------------------
@@ -315,7 +315,7 @@ def main():
         "(Explaining Alternaria ↔ Grey Spot and Diffuse-Lesion Class Confusion in YOLOv8-L1norm)",
         fontsize=13, fontweight="bold", y=1.01,
     )
-    fig13.savefig(args.out_dir / "fig13_gradcam_error_diagnosis.png", dpi=260, bbox_inches="tight", facecolor="white")
+    fig13.savefig(args.out_dir / "gradcam_boundary_error_diagnosis.png", dpi=260, bbox_inches="tight", facecolor="white")
     plt.close(fig13)
 
     # -----------------------------------------------------------------
@@ -437,7 +437,7 @@ def main():
     ax_b.set_title("(B) Quantitative Faithfulness Summary (n = 9 Classes)")
 
     fig14.suptitle("Figure 14: Quantitative Deletion Faithfulness Validation of YOLOv8-L1norm Grad-CAM Maps", fontsize=13.2, fontweight="bold", y=1.02)
-    fig14.savefig(args.out_dir / "fig14_gradcam_faithfulness_and_layer_energy.png", dpi=260, bbox_inches="tight", facecolor="white")
+    fig14.savefig(args.out_dir / "gradcam_deletion_faithfulness.png", dpi=260, bbox_inches="tight", facecolor="white")
     plt.close(fig14)
 
     (args.out_dir / "gradcam_faithfulness_metrics.json").write_text(json.dumps(summary_metrics, indent=2), encoding="utf-8")

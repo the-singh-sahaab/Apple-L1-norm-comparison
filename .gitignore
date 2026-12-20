@@ -23,13 +23,16 @@ env/
 *.yml
 
 # ---------------------------------------------------------------------------
-# Large binary exclusions (exceed GitHub 100 MB limit / Free LFS quota)
+# Large / redundant binary exclusions (GitHub 100 MB limit & Free LFS quota)
 # ---------------------------------------------------------------------------
 # Model checkpoints (.pt; includes two 512 MB VGG-16 files, total ~1.67 GB)
 *.pt
 
 # Oversized raw dataset archive (617.76 MB)
-Apple_l1norm/AppleDiseases Symptom Regions.v1i.yolo26.zip
+experiments/exploratory_yolo26/AppleDiseases Symptom Regions.v1i.yolo26.zip
+
+# Redundant zipped copy of results/benchmark_comparison/
+comparison-*.zip
 
 # ---------------------------------------------------------------------------
 # Python / OS / Editor artifacts

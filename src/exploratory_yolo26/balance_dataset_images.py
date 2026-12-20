@@ -10,7 +10,7 @@ import numpy as np
 from scipy.optimize import Bounds, LinearConstraint, milp
 import yaml
 
-from check_apple_balance import ROOT, class_names, scan, totals
+from check_class_balance import ROOT, class_names, scan, totals
 
 
 def balance(samples, nc, cap, seed):

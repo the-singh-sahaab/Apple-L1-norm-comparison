@@ -133,7 +133,7 @@ def main():
         print("Dataset",trial,flush=True)
     if a.train:
         from ultralytics import YOLO
-        from tune_apple26l import evaluate
+        from tune_yolo26l import evaluate
         cfg = yaml.safe_load((source/("train" if a.sampling=="cap7" else "fit")/"args.yaml").read_text())
         if Path(cfg["model"]).name!="yolo26l.pt" or cfg.get("single_cls"):
             raise ValueError("Expected multiclass YOLO26L")
